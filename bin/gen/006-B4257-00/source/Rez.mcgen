@@ -20,8 +20,19 @@ module Rez {
         (:initialized) var block_colon as ResourceId;
         (:initialized) var SimpleGradientTest as ResourceId;
         (:initialized) var GreenSimple as ResourceId;
+        (:initialized) var stillPic as ResourceId;
+        (:initialized) var firstMovePic as ResourceId;
+        (:initialized) var seconMovePic as ResourceId;
+        (:initialized) var thirdMovePic as ResourceId;
+        (:initialized) var fourthMovePic as ResourceId;
         (:initialized) var LauncherIcon as ResourceId;
     } // Drawables
+
+    module Fonts {
+        (:initialized) var TIFFontLarge as ResourceId;
+        (:initialized) var TIFFontSmall as ResourceId;
+        (:initialized) var TIFFontTiny as ResourceId;
+    } // Fonts
 
     module Strings {
         (:initialized) var AppName as ResourceId;
