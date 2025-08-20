@@ -4,206 +4,236 @@
     <pcToLineNum>
         <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="1" lineNum="26" parent="globals" pc="268435460" symbol="getApp"/>
         <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="1" lineNum="27" parent="globals" pc="268435470" symbol="getApp"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="2" lineNum="11" parent="globals/jwblockView" pc="268435481" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="2" lineNum="13" parent="globals/jwblockView" pc="268435481" symbol="&lt;init&gt;"/>
         <entry filename="c:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\bin\\gen\\006-B4260-00\\source\\Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435493" symbol="&lt;init&gt;"/>
         <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="4" lineNum="5" parent="globals/jwblockApp" pc="268435513" symbol="&lt;init&gt;"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="140" parent="globals/jwblockView" pc="268435525" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="141" parent="globals/jwblockView" pc="268435528" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="142" parent="globals/jwblockView" pc="268435532" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="144" parent="globals/jwblockView" pc="268435535" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="145" parent="globals/jwblockView" pc="268435561" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="146" parent="globals/jwblockView" pc="268435569" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="149" parent="globals/jwblockView" pc="268435577" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="150" parent="globals/jwblockView" pc="268435584" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="153" parent="globals/jwblockView" pc="268435591" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="154" parent="globals/jwblockView" pc="268435598" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="158" parent="globals/jwblockView" pc="268435605" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="161" parent="globals/jwblockView" pc="268435621" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="163" parent="globals/jwblockView" pc="268435630" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="166" parent="globals/jwblockView" pc="268435655" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="169" parent="globals/jwblockView" pc="268435662" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="170" parent="globals/jwblockView" pc="268435673" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="173" parent="globals/jwblockView" pc="268435678" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="177" parent="globals/jwblockView" pc="268435694" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="178" parent="globals/jwblockView" pc="268435701" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="180" parent="globals/jwblockView" pc="268435714" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="181" parent="globals/jwblockView" pc="268435722" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="183" parent="globals/jwblockView" pc="268435735" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="184" parent="globals/jwblockView" pc="268435743" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="185" parent="globals/jwblockView" pc="268435756" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="186" parent="globals/jwblockView" pc="268435764" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="188" parent="globals/jwblockView" pc="268435777" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="201" parent="globals/jwblockView" pc="268435787" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="202" parent="globals/jwblockView" pc="268435803" symbol="drawTime"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="240" parent="globals/jwblockView" pc="268435829" symbol="getShortDate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="241" parent="globals/jwblockView" pc="268435832" symbol="getShortDate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="244" parent="globals/jwblockView" pc="268435858" symbol="getShortDate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="245" parent="globals/jwblockView" pc="268435866" symbol="getShortDate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="247" parent="globals/jwblockView" pc="268435874" symbol="getShortDate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="208" parent="globals/jwblockView" pc="268435905" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="209" parent="globals/jwblockView" pc="268435908" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="211" parent="globals/jwblockView" pc="268435917" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="212" parent="globals/jwblockView" pc="268435924" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="213" parent="globals/jwblockView" pc="268435931" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="216" parent="globals/jwblockView" pc="268435938" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="217" parent="globals/jwblockView" pc="268435945" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="219" parent="globals/jwblockView" pc="268435962" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="9" lineNum="222" parent="globals/jwblockView" pc="268435993" symbol="formatNumberK"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="11" lineNum="70" parent="globals/jwblockView" pc="268436002" symbol="onLayout"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="12" lineNum="227" parent="globals/jwblockView" pc="268436005" symbol="formatTempF"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="12" lineNum="228" parent="globals/jwblockView" pc="268436008" symbol="formatTempF"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="12" lineNum="229" parent="globals/jwblockView" pc="268436014" symbol="formatTempF"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="12" lineNum="233" parent="globals/jwblockView" pc="268436023" symbol="formatTempF"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="12" lineNum="234" parent="globals/jwblockView" pc="268436036" symbol="formatTempF"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="12" lineNum="237" parent="globals/jwblockView" pc="268436052" symbol="formatTempF"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="37" parent="globals/jwblockView" pc="268436066" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="38" parent="globals/jwblockView" pc="268436068" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="40" parent="globals/jwblockView" pc="268436084" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="41" parent="globals/jwblockView" pc="268436122" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="43" parent="globals/jwblockView" pc="268436160" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="44" parent="globals/jwblockView" pc="268436198" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="45" parent="globals/jwblockView" pc="268436236" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="47" parent="globals/jwblockView" pc="268436274" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="48" parent="globals/jwblockView" pc="268436312" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="49" parent="globals/jwblockView" pc="268436350" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="52" parent="globals/jwblockView" pc="268436388" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="54" parent="globals/jwblockView" pc="268436398" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="55" parent="globals/jwblockView" pc="268436436" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="56" parent="globals/jwblockView" pc="268436475" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="57" parent="globals/jwblockView" pc="268436514" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="58" parent="globals/jwblockView" pc="268436553" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="59" parent="globals/jwblockView" pc="268436592" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="60" parent="globals/jwblockView" pc="268436631" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="61" parent="globals/jwblockView" pc="268436670" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="62" parent="globals/jwblockView" pc="268436709" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="63" parent="globals/jwblockView" pc="268436748" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="14" lineNum="64" parent="globals/jwblockView" pc="268436787" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="81" parent="globals/jwblockView" pc="268436827" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="84" parent="globals/jwblockView" pc="268436830" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="85" parent="globals/jwblockView" pc="268436842" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="87" parent="globals/jwblockView" pc="268436850" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="90" parent="globals/jwblockView" pc="268436867" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="92" parent="globals/jwblockView" pc="268436883" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="93" parent="globals/jwblockView" pc="268436903" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="94" parent="globals/jwblockView" pc="268436924" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="96" parent="globals/jwblockView" pc="268436945" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="98" parent="globals/jwblockView" pc="268436962" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="99" parent="globals/jwblockView" pc="268436979" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="100" parent="globals/jwblockView" pc="268436996" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="102" parent="globals/jwblockView" pc="268437013" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="104" parent="globals/jwblockView" pc="268437041" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="105" parent="globals/jwblockView" pc="268437050" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="106" parent="globals/jwblockView" pc="268437067" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="107" parent="globals/jwblockView" pc="268437082" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="110" parent="globals/jwblockView" pc="268437109" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="111" parent="globals/jwblockView" pc="268437123" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="112" parent="globals/jwblockView" pc="268437140" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="113" parent="globals/jwblockView" pc="268437155" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="115" parent="globals/jwblockView" pc="268437182" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="118" parent="globals/jwblockView" pc="268437200" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="119" parent="globals/jwblockView" pc="268437214" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="120" parent="globals/jwblockView" pc="268437231" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="121" parent="globals/jwblockView" pc="268437244" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="123" parent="globals/jwblockView" pc="268437272" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="126" parent="globals/jwblockView" pc="268437290" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="127" parent="globals/jwblockView" pc="268437304" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="128" parent="globals/jwblockView" pc="268437321" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="129" parent="globals/jwblockView" pc="268437336" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="131" parent="globals/jwblockView" pc="268437364" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="16" lineNum="12" parent="globals/jwblockApp" pc="268437383" symbol="onStart"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="17" lineNum="20" parent="globals/jwblockApp" pc="268437386" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="17" lineNum="21" parent="globals/jwblockApp" pc="268437388" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="18" lineNum="7" parent="globals/jwblockApp" pc="268437414" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="18" lineNum="8" parent="globals/jwblockApp" pc="268437416" symbol="initialize"/>
-        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="19" lineNum="16" parent="globals/jwblockApp" pc="268437429" symbol="onStop"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="170" parent="globals/jwblockView" pc="268435525" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="171" parent="globals/jwblockView" pc="268435528" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="172" parent="globals/jwblockView" pc="268435532" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="174" parent="globals/jwblockView" pc="268435535" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="175" parent="globals/jwblockView" pc="268435561" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="176" parent="globals/jwblockView" pc="268435569" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="179" parent="globals/jwblockView" pc="268435577" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="180" parent="globals/jwblockView" pc="268435584" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="183" parent="globals/jwblockView" pc="268435591" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="184" parent="globals/jwblockView" pc="268435598" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="188" parent="globals/jwblockView" pc="268435605" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="191" parent="globals/jwblockView" pc="268435621" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="193" parent="globals/jwblockView" pc="268435630" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="196" parent="globals/jwblockView" pc="268435655" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="199" parent="globals/jwblockView" pc="268435662" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="200" parent="globals/jwblockView" pc="268435673" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="203" parent="globals/jwblockView" pc="268435678" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="207" parent="globals/jwblockView" pc="268435694" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="208" parent="globals/jwblockView" pc="268435701" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="210" parent="globals/jwblockView" pc="268435714" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="211" parent="globals/jwblockView" pc="268435722" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="213" parent="globals/jwblockView" pc="268435735" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="214" parent="globals/jwblockView" pc="268435743" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="215" parent="globals/jwblockView" pc="268435756" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="216" parent="globals/jwblockView" pc="268435764" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="218" parent="globals/jwblockView" pc="268435777" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="231" parent="globals/jwblockView" pc="268435787" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="5" lineNum="232" parent="globals/jwblockView" pc="268435803" symbol="drawTime"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="270" parent="globals/jwblockView" pc="268435829" symbol="getShortDate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="271" parent="globals/jwblockView" pc="268435832" symbol="getShortDate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="273" parent="globals/jwblockView" pc="268435858" symbol="getShortDate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="6" lineNum="275" parent="globals/jwblockView" pc="268435866" symbol="getShortDate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="278" parent="globals/jwblockView" pc="268435888" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="280" parent="globals/jwblockView" pc="268435891" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="281" parent="globals/jwblockView" pc="268435928" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="285" parent="globals/jwblockView" pc="268435933" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="290" parent="globals/jwblockView" pc="268435967" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="290" parent="globals/jwblockView" pc="268435973" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="291" parent="globals/jwblockView" pc="268435978" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="292" parent="globals/jwblockView" pc="268435987" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="292" parent="globals/jwblockView" pc="268435993" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="7" lineNum="295" parent="globals/jwblockView" pc="268435998" symbol="getLatestBodyBattery"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="238" parent="globals/jwblockView" pc="268436023" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="239" parent="globals/jwblockView" pc="268436026" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="241" parent="globals/jwblockView" pc="268436035" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="242" parent="globals/jwblockView" pc="268436042" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="243" parent="globals/jwblockView" pc="268436049" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="246" parent="globals/jwblockView" pc="268436056" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="247" parent="globals/jwblockView" pc="268436063" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="249" parent="globals/jwblockView" pc="268436080" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="10" lineNum="252" parent="globals/jwblockView" pc="268436111" symbol="formatNumberK"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="12" lineNum="76" parent="globals/jwblockView" pc="268436120" symbol="onLayout"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="13" lineNum="257" parent="globals/jwblockView" pc="268436123" symbol="formatTempF"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="13" lineNum="258" parent="globals/jwblockView" pc="268436126" symbol="formatTempF"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="13" lineNum="259" parent="globals/jwblockView" pc="268436132" symbol="formatTempF"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="13" lineNum="263" parent="globals/jwblockView" pc="268436141" symbol="formatTempF"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="13" lineNum="264" parent="globals/jwblockView" pc="268436154" symbol="formatTempF"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="13" lineNum="267" parent="globals/jwblockView" pc="268436170" symbol="formatTempF"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="43" parent="globals/jwblockView" pc="268436184" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="44" parent="globals/jwblockView" pc="268436186" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="46" parent="globals/jwblockView" pc="268436202" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="47" parent="globals/jwblockView" pc="268436240" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="49" parent="globals/jwblockView" pc="268436278" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="50" parent="globals/jwblockView" pc="268436316" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="51" parent="globals/jwblockView" pc="268436354" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="53" parent="globals/jwblockView" pc="268436392" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="54" parent="globals/jwblockView" pc="268436430" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="55" parent="globals/jwblockView" pc="268436468" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="58" parent="globals/jwblockView" pc="268436506" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="60" parent="globals/jwblockView" pc="268436516" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="61" parent="globals/jwblockView" pc="268436554" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="62" parent="globals/jwblockView" pc="268436593" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="63" parent="globals/jwblockView" pc="268436632" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="64" parent="globals/jwblockView" pc="268436671" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="65" parent="globals/jwblockView" pc="268436710" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="66" parent="globals/jwblockView" pc="268436749" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="67" parent="globals/jwblockView" pc="268436788" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="68" parent="globals/jwblockView" pc="268436827" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="69" parent="globals/jwblockView" pc="268436866" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="15" lineNum="70" parent="globals/jwblockView" pc="268436905" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="87" parent="globals/jwblockView" pc="268436945" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="90" parent="globals/jwblockView" pc="268436948" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="91" parent="globals/jwblockView" pc="268436960" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="93" parent="globals/jwblockView" pc="268436968" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="96" parent="globals/jwblockView" pc="268436985" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="98" parent="globals/jwblockView" pc="268437001" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="99" parent="globals/jwblockView" pc="268437021" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="100" parent="globals/jwblockView" pc="268437042" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="102" parent="globals/jwblockView" pc="268437063" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="104" parent="globals/jwblockView" pc="268437080" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="105" parent="globals/jwblockView" pc="268437097" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="106" parent="globals/jwblockView" pc="268437114" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="107" parent="globals/jwblockView" pc="268437131" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="109" parent="globals/jwblockView" pc="268437148" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="111" parent="globals/jwblockView" pc="268437175" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="113" parent="globals/jwblockView" pc="268437188" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="114" parent="globals/jwblockView" pc="268437197" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="115" parent="globals/jwblockView" pc="268437227" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="118" parent="globals/jwblockView" pc="268437255" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="120" parent="globals/jwblockView" pc="268437272" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="121" parent="globals/jwblockView" pc="268437281" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="122" parent="globals/jwblockView" pc="268437298" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="123" parent="globals/jwblockView" pc="268437313" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="126" parent="globals/jwblockView" pc="268437339" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="127" parent="globals/jwblockView" pc="268437353" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="128" parent="globals/jwblockView" pc="268437370" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="129" parent="globals/jwblockView" pc="268437385" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="131" parent="globals/jwblockView" pc="268437412" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="134" parent="globals/jwblockView" pc="268437430" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="135" parent="globals/jwblockView" pc="268437444" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="136" parent="globals/jwblockView" pc="268437461" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="137" parent="globals/jwblockView" pc="268437474" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="139" parent="globals/jwblockView" pc="268437502" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="142" parent="globals/jwblockView" pc="268437520" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="143" parent="globals/jwblockView" pc="268437534" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="144" parent="globals/jwblockView" pc="268437551" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="145" parent="globals/jwblockView" pc="268437566" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="147" parent="globals/jwblockView" pc="268437594" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="152" parent="globals/jwblockView" pc="268437612" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="153" parent="globals/jwblockView" pc="268437620" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="154" parent="globals/jwblockView" pc="268437626" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="156" parent="globals/jwblockView" pc="268437650" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="157" parent="globals/jwblockView" pc="268437654" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="161" parent="globals/jwblockView" pc="268437687" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockView.mc" id="16" lineNum="162" parent="globals/jwblockView" pc="268437704" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="17" lineNum="12" parent="globals/jwblockApp" pc="268437732" symbol="onStart"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="18" lineNum="20" parent="globals/jwblockApp" pc="268437735" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="18" lineNum="21" parent="globals/jwblockApp" pc="268437737" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="19" lineNum="7" parent="globals/jwblockApp" pc="268437763" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="19" lineNum="8" parent="globals/jwblockApp" pc="268437765" symbol="initialize"/>
+        <entry filename="C:\\Users\\jwbma\\Documents\\GarminApps\\jwblock\\source\\jwblockApp.mc" id="20" lineNum="16" parent="globals/jwblockApp" pc="268437778" symbol="onStop"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
-        <entry field="true" id="24" symbol="smallFont"/>
-        <entry field="true" id="32" symbol="GreenTop"/>
-        <entry field="true" id="54" symbol="thirdMovePic"/>
+        <entry field="true" id="27" symbol="smallFont"/>
+        <entry field="true" id="36" symbol="GreenTop"/>
+        <entry field="true" id="58" symbol="thirdMovePic"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
-        <entry field="true" id="56" symbol="ArvoSmall40"/>
-        <entry field="true" id="13" symbol="currentHR"/>
-        <entry field="true" id="55" symbol="ArvoSmall"/>
-        <entry field="true" id="50" symbol="firstMovePic"/>
+        <entry field="true" id="60" symbol="ArvoSmall40"/>
+        <entry field="true" id="14" symbol="currentHR"/>
+        <entry field="true" id="25" symbol="lastBodyBattStr"/>
+        <entry field="true" id="59" symbol="ArvoSmall"/>
+        <entry field="true" id="54" symbol="firstMovePic"/>
         <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry id="8391839" method="true" symbol="getBodyBatteryHistory"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
-        <entry field="true" id="51" symbol="fourthMovePic"/>
-        <entry field="true" id="53" symbol="stillPic"/>
-        <entry id="18" method="true" symbol="drawTime"/>
-        <entry field="true" id="59" symbol="AppName"/>
+        <entry field="true" id="55" symbol="fourthMovePic"/>
+        <entry field="true" id="12" symbol="currentBatt"/>
+        <entry field="true" id="57" symbol="stillPic"/>
+        <entry id="19" method="true" symbol="drawTime"/>
+        <entry field="true" id="63" symbol="AppName"/>
         <entry id="8388633" module="true" symbol="ActivityMonitor"/>
         <entry id="5" module="true" symbol="globals/Rez/Strings"/>
         <entry id="8388772" module="true" object="true" symbol="Fonts"/>
-        <entry field="true" id="25" symbol="smallFont40"/>
-        <entry id="21" method="true" symbol="getShortDate"/>
+        <entry field="true" id="28" symbol="smallFont40"/>
+        <entry id="23" method="true" symbol="getShortDate"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
-        <entry field="true" id="14" symbol="currentInfo"/>
-        <entry field="true" id="16" symbol="currentTemp"/>
+        <entry field="true" id="15" symbol="currentInfo"/>
+        <entry field="true" id="17" symbol="currentTemp"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
-        <entry field="true" id="27" symbol="weatherInfo"/>
-        <entry field="true" id="37" symbol="StepsIcon"/>
+        <entry field="true" id="31" symbol="weatherInfo"/>
+        <entry field="true" id="41" symbol="StepsIcon"/>
         <entry id="8391489" module="true" symbol="Weather"/>
         <entry field="true" id="9" symbol="backgroundImage"/>
         <entry field="true" id="10" symbol="backgroundTop"/>
         <entry id="8388771" module="true" object="true" symbol="Drawables"/>
-        <entry field="true" id="23" symbol="smallBoldFont"/>
+        <entry field="true" id="26" symbol="smallBoldFont"/>
         <entry id="8389275" method="true" symbol="getApp"/>
-        <entry field="true" id="28" symbol="yellowTwo"/>
-        <entry field="true" id="12" symbol="currentCals"/>
+        <entry field="true" id="32" symbol="yellowTwo"/>
+        <entry field="true" id="13" symbol="currentCals"/>
         <entry id="8389122" method="true" symbol="onLayout"/>
         <entry id="8389376" method="true" symbol="onEnterSleep"/>
-        <entry field="true" id="41" symbol="block_2_yellow"/>
-        <entry field="true" id="29" symbol="BlackTrisection"/>
-        <entry field="true" id="34" symbol="HeartRateIcon"/>
+        <entry field="true" id="45" symbol="block_2_yellow"/>
+        <entry field="true" id="33" symbol="BlackTrisection"/>
+        <entry field="true" id="38" symbol="HeartRateIcon"/>
         <entry field="true" id="11" symbol="calsIcon"/>
-        <entry field="true" id="58" symbol="ArvoTest"/>
+        <entry field="true" id="30" symbol="systemInfo"/>
+        <entry field="true" id="62" symbol="ArvoTest"/>
         <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8389809" symbol="order"/>
         <entry field="true" id="8" symbol="actInfo"/>
-        <entry field="true" id="17" symbol="digitImages"/>
+        <entry field="true" id="18" symbol="digitImages"/>
         <entry id="8389377" method="true" symbol="onExitSleep"/>
         <entry id="8388644" module="true" symbol="System"/>
-        <entry field="true" id="48" symbol="block_9"/>
-        <entry field="true" id="47" symbol="block_8"/>
-        <entry field="true" id="46" symbol="block_7"/>
-        <entry field="true" id="45" symbol="block_6"/>
-        <entry field="true" id="44" symbol="block_5"/>
-        <entry field="true" id="43" symbol="block_4"/>
-        <entry field="true" id="42" symbol="block_3"/>
-        <entry field="true" id="40" symbol="block_2"/>
-        <entry field="true" id="39" symbol="block_1"/>
-        <entry field="true" id="38" symbol="block_0"/>
+        <entry field="true" id="52" symbol="block_9"/>
+        <entry field="true" id="51" symbol="block_8"/>
+        <entry field="true" id="50" symbol="block_7"/>
+        <entry field="true" id="49" symbol="block_6"/>
+        <entry field="true" id="48" symbol="block_5"/>
+        <entry field="true" id="47" symbol="block_4"/>
+        <entry field="true" id="46" symbol="block_3"/>
+        <entry field="true" id="44" symbol="block_2"/>
+        <entry field="true" id="43" symbol="block_1"/>
+        <entry field="true" id="42" symbol="block_0"/>
         <entry id="8388645" module="true" symbol="Time"/>
         <entry id="8388769" module="true" object="true" symbol="Rez"/>
-        <entry id="19" method="true" symbol="formatNumberK"/>
+        <entry id="20" method="true" symbol="formatNumberK"/>
         <entry id="6" object="true" symbol="jwblockApp"/>
         <entry id="8388640" module="true" symbol="Lang"/>
-        <entry field="true" id="35" symbol="LauncherIcon"/>
+        <entry field="true" id="39" symbol="LauncherIcon"/>
         <entry id="8388610" symbol="statics"/>
         <entry id="8389123" method="true" symbol="onShow"/>
-        <entry field="true" id="30" symbol="CalsBurnedIcon"/>
+        <entry field="true" id="34" symbol="CalsBurnedIcon"/>
         <entry id="8389350" module="true" symbol="globals"/>
         <entry id="8388770" module="true" object="true" symbol="Strings"/>
         <entry id="8388702" method="true" symbol="initialize"/>
         <entry id="8389279" method="true" symbol="onStart"/>
-        <entry field="true" id="57" symbol="ArvoSmallBold"/>
-        <entry field="true" id="22" symbol="hrIcon"/>
+        <entry field="true" id="61" symbol="ArvoSmallBold"/>
+        <entry field="true" id="24" symbol="hrIcon"/>
+        <entry id="8389808" symbol="period"/>
         <entry id="7" object="true" symbol="jwblockView"/>
-        <entry field="true" id="49" symbol="block_colon"/>
-        <entry field="true" id="31" symbol="GreenSimple"/>
+        <entry field="true" id="53" symbol="block_colon"/>
+        <entry field="true" id="35" symbol="GreenSimple"/>
         <entry id="8389280" method="true" symbol="getInitialView"/>
         <entry id="8389281" method="true" symbol="onStop"/>
-        <entry field="true" id="36" symbol="SimpleGradientTest"/>
-        <entry field="true" id="33" symbol="GreenTrisection"/>
-        <entry field="true" id="26" symbol="stepsIcon"/>
-        <entry field="true" id="52" symbol="seconMovePic"/>
-        <entry id="20" method="true" symbol="formatTempF"/>
+        <entry field="true" id="40" symbol="SimpleGradientTest"/>
+        <entry id="8389781" module="true" symbol="SensorHistory"/>
+        <entry id="22" method="true" symbol="getLatestBodyBattery"/>
+        <entry field="true" id="37" symbol="GreenTrisection"/>
+        <entry field="true" id="29" symbol="stepsIcon"/>
+        <entry field="true" id="56" symbol="seconMovePic"/>
+        <entry id="21" method="true" symbol="formatTempF"/>
         <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
         <entry id="8389125" method="true" symbol="onHide"/>
         <entry id="8388635" module="true" symbol="Application"/>
-        <entry field="true" id="15" symbol="currentSteps"/>
+        <entry field="true" id="16" symbol="currentSteps"/>
     </symbolTable>
     <localVars>
         <entry arg="true" endPc="268435828" name="dc" stackId="1" startPc="268435525"/>
@@ -223,21 +253,25 @@
         <entry endPc="268435827" name="y" stackId="15" startPc="268435528"/>
         <entry endPc="268435827" name="i" stackId="16" startPc="268435694"/>
         <entry endPc="268435817" name="img" stackId="17" startPc="268435694"/>
-        <entry endPc="268435904" name="today" stackId="1" startPc="268435832"/>
-        <entry endPc="268435904" name="dayName" stackId="2" startPc="268435832"/>
-        <entry endPc="268435904" name="monthName" stackId="3" startPc="268435832"/>
-        <entry arg="true" endPc="268436001" name="value" stackId="1" startPc="268435905"/>
-        <entry endPc="268435989" name="tenths" stackId="2" startPc="268435917"/>
-        <entry endPc="268435989" name="mainPart" stackId="3" startPc="268435917"/>
-        <entry endPc="268435989" name="decimalPart" stackId="4" startPc="268435917"/>
-        <entry arg="true" endPc="268436065" name="celsius" stackId="1" startPc="268436005"/>
-        <entry endPc="268436065" name="fahrenheit" stackId="2" startPc="268436008"/>
-        <entry endPc="268436065" name="rounded" stackId="3" startPc="268436008"/>
-        <entry arg="true" endPc="268437382" name="dc" stackId="1" startPc="268436827"/>
-        <entry endPc="268437105" name="tempString" stackId="2" startPc="268437050"/>
-        <entry endPc="268437178" name="calsString" stackId="3" startPc="268437123"/>
-        <entry endPc="268437268" name="hrString" stackId="4" startPc="268437214"/>
-        <entry endPc="268437360" name="stepsString" stackId="5" startPc="268437304"/>
+        <entry endPc="268435887" name="today" stackId="1" startPc="268435832"/>
+        <entry endPc="268435887" name="monthName" stackId="2" startPc="268435832"/>
+        <entry endPc="268436022" name="it" stackId="1" startPc="268435891"/>
+        <entry endPc="268436022" name="sample" stackId="2" startPc="268435891"/>
+        <entry arg="true" endPc="268436119" name="value" stackId="1" startPc="268436023"/>
+        <entry endPc="268436107" name="tenths" stackId="2" startPc="268436035"/>
+        <entry endPc="268436107" name="mainPart" stackId="3" startPc="268436035"/>
+        <entry endPc="268436107" name="decimalPart" stackId="4" startPc="268436035"/>
+        <entry arg="true" endPc="268436183" name="celsius" stackId="1" startPc="268436123"/>
+        <entry endPc="268436183" name="fahrenheit" stackId="2" startPc="268436126"/>
+        <entry endPc="268436183" name="rounded" stackId="3" startPc="268436126"/>
+        <entry arg="true" endPc="268437731" name="dc" stackId="1" startPc="268436945"/>
+        <entry endPc="268437251" name="battString" stackId="2" startPc="268437197"/>
+        <entry endPc="268437335" name="tempString" stackId="3" startPc="268437281"/>
+        <entry endPc="268437408" name="calsString" stackId="4" startPc="268437353"/>
+        <entry endPc="268437498" name="hrString" stackId="5" startPc="268437444"/>
+        <entry endPc="268437590" name="stepsString" stackId="6" startPc="268437534"/>
+        <entry endPc="268437643" name="bb" stackId="7" startPc="268437612"/>
+        <entry endPc="268437681" name="ex" stackId="8" startPc="268437650"/>
     </localVars>
     <deviceInfo deviceVersion="7b60046ebc6cbbbfd1a31636a2da0520945bb7b1" partNumber="006-B4260-00"/>
     <annotations>
@@ -276,11 +310,11 @@
     <dataEntryOffsetMappings>
         <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
         <dataEntry label="globals/jwblockView" offset="125" parentId="globals" symbolId="jwblockView" type="class"/>
-        <dataEntry label="globals/Rez" offset="412" parentId="globals" symbolId="Rez" type="module"/>
-        <dataEntry label="globals/jwblockApp" offset="465" parentId="globals" symbolId="jwblockApp" type="class"/>
-        <dataEntry label="globals/Rez/Drawables" offset="536" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Fonts" offset="796" parentId="Rez" symbolId="Fonts" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="858" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/Rez" offset="448" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/jwblockApp" offset="501" parentId="globals" symbolId="jwblockApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="572" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="832" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="894" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
         <functionEntry accessMode="public" endPc="268435480" name="getApp" startPc="268435460">
@@ -300,7 +334,10 @@
             <param id="timeString"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435904" name="getShortDate" parent="jwblockView" startPc="268435829">
+        <functionEntry accessMode="public" endPc="268435887" name="getShortDate" parent="jwblockView" startPc="268435829">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436022" name="getLatestBodyBattery" parent="jwblockView" startPc="268435888">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onHide" parent="jwblockView">
@@ -309,28 +346,28 @@
         <functionEntry accessMode="public" name="onExitSleep" parent="jwblockView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436001" name="formatNumberK" parent="jwblockView" startPc="268435905">
+        <functionEntry accessMode="public" endPc="268436119" name="formatNumberK" parent="jwblockView" startPc="268436023">
             <param id="value"/>
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onShow" parent="jwblockView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436004" name="onLayout" parent="jwblockView" startPc="268436002">
+        <functionEntry accessMode="public" endPc="268436122" name="onLayout" parent="jwblockView" startPc="268436120">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436065" name="formatTempF" parent="jwblockView" startPc="268436005">
+        <functionEntry accessMode="public" endPc="268436183" name="formatTempF" parent="jwblockView" startPc="268436123">
             <param id="celsius"/>
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onEnterSleep" parent="jwblockView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436826" name="initialize" parent="jwblockView" startPc="268436066">
+        <functionEntry accessMode="public" endPc="268436944" name="initialize" parent="jwblockView" startPc="268436184">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437382" name="onUpdate" parent="jwblockView" startPc="268436827">
+        <functionEntry accessMode="public" endPc="268437731" name="onUpdate" parent="jwblockView" startPc="268436945">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
@@ -343,17 +380,17 @@
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437385" name="onStart" parent="jwblockApp" startPc="268437383">
+        <functionEntry accessMode="public" endPc="268437734" name="onStart" parent="jwblockApp" startPc="268437732">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437413" name="getInitialView" parent="jwblockApp" startPc="268437386">
+        <functionEntry accessMode="public" endPc="268437762" name="getInitialView" parent="jwblockApp" startPc="268437735">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437428" name="initialize" parent="jwblockApp" startPc="268437414">
+        <functionEntry accessMode="public" endPc="268437777" name="initialize" parent="jwblockApp" startPc="268437763">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437431" name="onStop" parent="jwblockApp" startPc="268437429">
+        <functionEntry accessMode="public" endPc="268437780" name="onStop" parent="jwblockApp" startPc="268437778">
             <param id="state"/>
             <documentation/>
         </functionEntry>

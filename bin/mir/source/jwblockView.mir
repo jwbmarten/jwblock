@@ -14,1217 +14,1411 @@ using Toybox.Time.Gregorian;
 using Toybox.ActivityMonitor;
 [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 9; @symbol_usingdef<0> = [Toybox,9,6,12]; @symbol_usingdef<1> = [Weather,9,13,20]; ]
 using Toybox.Weather;
-[ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 11; @symbol_classdef = [jwblockView,11,6,17]; @symbol_extends<0> = [WatchUi,11,26,33]; @symbol_extends<1> = [WatchFace,11,34,43]; ]
+[ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 10; @symbol_usingdef<0> = [Toybox,10,6,12]; @symbol_usingdef<1> = [SensorHistory,10,13,26]; ]
+using Toybox.SensorHistory;
+[ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 13; @symbol_classdef = [jwblockView,13,6,17]; @symbol_extends<0> = [WatchUi,13,26,33]; @symbol_extends<1> = [WatchFace,13,34,43]; ]
 class jwblockView extends WatchUi.WatchFace {
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 11; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 13; ]
     <init> {
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 11; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 13; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 13; @position = 8; @symbol_vardef = [backgroundImage,13,8,23]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 15; @position = 8; @symbol_vardef = [backgroundImage,15,8,23]; ]
     var backgroundImage;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 14; @position = 8; @symbol_vardef = [backgroundTop,14,8,21]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 16; @position = 8; @symbol_vardef = [backgroundTop,16,8,21]; ]
     var backgroundTop;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 16; @position = 8; @symbol_vardef = [hrIcon,16,8,14]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 18; @position = 8; @symbol_vardef = [hrIcon,18,8,14]; ]
     var hrIcon;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 17; @position = 8; @symbol_vardef = [calsIcon,17,8,16]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 19; @position = 8; @symbol_vardef = [calsIcon,19,8,16]; ]
     var calsIcon;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 18; @position = 8; @symbol_vardef = [stepsIcon,18,8,17]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 20; @position = 8; @symbol_vardef = [stepsIcon,20,8,17]; ]
     var stepsIcon;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 20; @position = 8; @symbol_vardef = [digitImages,20,8,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 22; @position = 8; @symbol_vardef = [digitImages,22,8,19]; ]
     var digitImages;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 22; @position = 8; @symbol_vardef = [yellowTwo,22,8,17]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 24; @position = 8; @symbol_vardef = [yellowTwo,24,8,17]; ]
     var yellowTwo;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 24; @position = 8; @symbol_vardef = [smallFont,24,8,17]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 26; @position = 8; @symbol_vardef = [smallFont,26,8,17]; ]
     var smallFont;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 25; @position = 8; @symbol_vardef = [smallFont40,25,8,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 27; @position = 8; @symbol_vardef = [smallFont40,27,8,19]; ]
     var smallFont40;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 26; @position = 8; @symbol_vardef = [smallBoldFont,26,8,21]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 28; @position = 8; @symbol_vardef = [smallBoldFont,28,8,21]; ]
     var smallBoldFont;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 28; @position = 8; @symbol_vardef = [currentInfo,28,8,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 30; @position = 8; @symbol_vardef = [currentInfo,30,8,19]; ]
     var currentInfo;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 29; @position = 8; @symbol_vardef = [actInfo,29,8,15]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 31; @position = 8; @symbol_vardef = [actInfo,31,8,15]; ]
     var actInfo;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 30; @position = 8; @symbol_vardef = [weatherInfo,30,8,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 32; @position = 8; @symbol_vardef = [weatherInfo,32,8,19]; ]
     var weatherInfo;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 32; @position = 8; @symbol_vardef = [currentHR,32,8,17]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 33; @position = 8; @symbol_vardef = [systemInfo,33,8,18]; ]
+    var systemInfo;
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 35; @position = 8; @symbol_vardef = [currentHR,35,8,17]; ]
     var currentHR;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 33; @position = 8; @symbol_vardef = [currentCals,33,8,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 36; @position = 8; @symbol_vardef = [currentCals,36,8,19]; ]
     var currentCals;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 34; @position = 8; @symbol_vardef = [currentSteps,34,8,20]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 37; @position = 8; @symbol_vardef = [currentSteps,37,8,20]; ]
     var currentSteps;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 35; @position = 8; @symbol_vardef = [currentTemp,35,8,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 38; @position = 8; @symbol_vardef = [currentTemp,38,8,19]; ]
     var currentTemp;
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 37; @symbol_functiondef = [initialize,37,9,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 39; @position = 8; @symbol_vardef = [currentBatt,39,8,19]; ]
+    var currentBatt;
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 40; @position = 8; @symbol_vardef = [lastBodyBattStr,40,8,23]; @symbol_type<0> = [String,40,27,33]; ]
+    var lastBodyBattStr as String = "--";
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 43; @symbol_functiondef = [initialize,43,9,19]; ]
     function initialize() as Void {
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_37_22_67_0_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 38 4 ]
-        symbol [ WatchUi %tmp.1 38 4 11 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_43_22_73_0_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 44 4 ]
+        symbol [ WatchUi %tmp.1 44 4 11 ];
         %tmp.1 = getm $.Toybox.WatchUi;
-        symbol [ WatchFace %tmp.2 38 12 21 ];
+        symbol [ WatchFace %tmp.2 44 12 21 ];
         %tmp.2 = getv %tmp.1 :WatchFace;
-        symbol [ initialize %tmp.3 38 22 32 ];
+        symbol [ initialize %tmp.3 44 22 32 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 40 4 ]
-        symbol [ Application %tmp.5 40 22 33 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 46 4 ]
+        symbol [ Application %tmp.5 46 22 33 ];
         %tmp.5 = getv ? :Application;
-        symbol [ loadResource %tmp.6 40 34 46 ];
+        symbol [ loadResource %tmp.6 46 34 46 ];
         %tmp.6 = getv function %tmp.5 :loadResource;
-        symbol [ Rez %tmp.8 40 47 50 ];
+        symbol [ Rez %tmp.8 46 47 50 ];
         %tmp.8 = getv ? :Rez;
-        symbol [ Drawables %tmp.9 40 51 60 ];
+        symbol [ Drawables %tmp.9 46 51 60 ];
         %tmp.9 = getv %tmp.8 :Drawables;
-        symbol [ BlackTrisection %tmp.10 40 61 76 ];
+        symbol [ BlackTrisection %tmp.10 46 61 76 ];
         %tmp.10 = getv %tmp.9 :BlackTrisection;
         %tmp.11 = invoke %tmp.5 %tmp.6(%tmp.10);
         %tmp.12 = as %tmp.11 BitmapResource;
-        symbol [ BitmapResource %tmp.12 40 81 95 ];
-        symbol [ backgroundImage ? 40 4 19 ];
+        symbol [ BitmapResource %tmp.12 46 81 95 ];
+        symbol [ backgroundImage ? 46 4 19 ];
         putv self :backgroundImage %tmp.12;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 41 4 ]
-        symbol [ Application %tmp.14 41 20 31 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 47 4 ]
+        symbol [ Application %tmp.14 47 20 31 ];
         %tmp.14 = getv ? :Application;
-        symbol [ loadResource %tmp.15 41 32 44 ];
+        symbol [ loadResource %tmp.15 47 32 44 ];
         %tmp.15 = getv function %tmp.14 :loadResource;
-        symbol [ Rez %tmp.17 41 45 48 ];
+        symbol [ Rez %tmp.17 47 45 48 ];
         %tmp.17 = getv ? :Rez;
-        symbol [ Drawables %tmp.18 41 49 58 ];
+        symbol [ Drawables %tmp.18 47 49 58 ];
         %tmp.18 = getv %tmp.17 :Drawables;
-        symbol [ GreenTop %tmp.19 41 59 67 ];
+        symbol [ GreenTop %tmp.19 47 59 67 ];
         %tmp.19 = getv %tmp.18 :GreenTop;
         %tmp.20 = invoke %tmp.14 %tmp.15(%tmp.19);
         %tmp.21 = as %tmp.20 BitmapResource;
-        symbol [ BitmapResource %tmp.21 41 72 86 ];
-        symbol [ backgroundTop ? 41 4 17 ];
+        symbol [ BitmapResource %tmp.21 47 72 86 ];
+        symbol [ backgroundTop ? 47 4 17 ];
         putv self :backgroundTop %tmp.21;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 43 4 ]
-        symbol [ Application %tmp.23 43 13 24 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 49 4 ]
+        symbol [ Application %tmp.23 49 13 24 ];
         %tmp.23 = getv ? :Application;
-        symbol [ loadResource %tmp.24 43 25 37 ];
+        symbol [ loadResource %tmp.24 49 25 37 ];
         %tmp.24 = getv function %tmp.23 :loadResource;
-        symbol [ Rez %tmp.26 43 38 41 ];
+        symbol [ Rez %tmp.26 49 38 41 ];
         %tmp.26 = getv ? :Rez;
-        symbol [ Drawables %tmp.27 43 42 51 ];
+        symbol [ Drawables %tmp.27 49 42 51 ];
         %tmp.27 = getv %tmp.26 :Drawables;
-        symbol [ HeartRateIcon %tmp.28 43 52 65 ];
+        symbol [ HeartRateIcon %tmp.28 49 52 65 ];
         %tmp.28 = getv %tmp.27 :HeartRateIcon;
         %tmp.29 = invoke %tmp.23 %tmp.24(%tmp.28);
-        symbol [ hrIcon ? 43 4 10 ];
+        symbol [ hrIcon ? 49 4 10 ];
         putv self :hrIcon %tmp.29;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 44 4 ]
-        symbol [ Application %tmp.31 44 15 26 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 50 4 ]
+        symbol [ Application %tmp.31 50 15 26 ];
         %tmp.31 = getv ? :Application;
-        symbol [ loadResource %tmp.32 44 27 39 ];
+        symbol [ loadResource %tmp.32 50 27 39 ];
         %tmp.32 = getv function %tmp.31 :loadResource;
-        symbol [ Rez %tmp.34 44 40 43 ];
+        symbol [ Rez %tmp.34 50 40 43 ];
         %tmp.34 = getv ? :Rez;
-        symbol [ Drawables %tmp.35 44 44 53 ];
+        symbol [ Drawables %tmp.35 50 44 53 ];
         %tmp.35 = getv %tmp.34 :Drawables;
-        symbol [ CalsBurnedIcon %tmp.36 44 54 68 ];
+        symbol [ CalsBurnedIcon %tmp.36 50 54 68 ];
         %tmp.36 = getv %tmp.35 :CalsBurnedIcon;
         %tmp.37 = invoke %tmp.31 %tmp.32(%tmp.36);
-        symbol [ calsIcon ? 44 4 12 ];
+        symbol [ calsIcon ? 50 4 12 ];
         putv self :calsIcon %tmp.37;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 45 4 ]
-        symbol [ Application %tmp.39 45 16 27 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 51 4 ]
+        symbol [ Application %tmp.39 51 16 27 ];
         %tmp.39 = getv ? :Application;
-        symbol [ loadResource %tmp.40 45 28 40 ];
+        symbol [ loadResource %tmp.40 51 28 40 ];
         %tmp.40 = getv function %tmp.39 :loadResource;
-        symbol [ Rez %tmp.42 45 41 44 ];
+        symbol [ Rez %tmp.42 51 41 44 ];
         %tmp.42 = getv ? :Rez;
-        symbol [ Drawables %tmp.43 45 45 54 ];
+        symbol [ Drawables %tmp.43 51 45 54 ];
         %tmp.43 = getv %tmp.42 :Drawables;
-        symbol [ StepsIcon %tmp.44 45 55 64 ];
+        symbol [ StepsIcon %tmp.44 51 55 64 ];
         %tmp.44 = getv %tmp.43 :StepsIcon;
         %tmp.45 = invoke %tmp.39 %tmp.40(%tmp.44);
-        symbol [ stepsIcon ? 45 4 13 ];
+        symbol [ stepsIcon ? 51 4 13 ];
         putv self :stepsIcon %tmp.45;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 47 4 ]
-        symbol [ WatchUi %tmp.46 47 16 23 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 53 4 ]
+        symbol [ WatchUi %tmp.46 53 16 23 ];
         %tmp.46 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.47 47 24 36 ];
+        symbol [ loadResource %tmp.47 53 24 36 ];
         %tmp.47 = getv function %tmp.46 :loadResource;
-        symbol [ Rez %tmp.49 47 37 40 ];
+        symbol [ Rez %tmp.49 53 37 40 ];
         %tmp.49 = getv ? :Rez;
-        symbol [ Fonts %tmp.50 47 41 46 ];
+        symbol [ Fonts %tmp.50 53 41 46 ];
         %tmp.50 = getv %tmp.49 :Fonts;
-        symbol [ ArvoSmall %tmp.51 47 47 56 ];
+        symbol [ ArvoSmall %tmp.51 53 47 56 ];
         %tmp.51 = getv %tmp.50 :ArvoSmall;
         %tmp.52 = invoke %tmp.46 %tmp.47(%tmp.51);
         %tmp.53 = as %tmp.52 Graphics.FontType;
-        symbol [ Graphics %tmp.53 47 61 69 ];
-        symbol [ FontType %tmp.53 47 70 78 ];
-        symbol [ smallFont ? 47 4 13 ];
+        symbol [ Graphics %tmp.53 53 61 69 ];
+        symbol [ FontType %tmp.53 53 70 78 ];
+        symbol [ smallFont ? 53 4 13 ];
         putv self :smallFont %tmp.53;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 48 4 ]
-        symbol [ WatchUi %tmp.54 48 18 25 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 54 4 ]
+        symbol [ WatchUi %tmp.54 54 18 25 ];
         %tmp.54 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.55 48 26 38 ];
+        symbol [ loadResource %tmp.55 54 26 38 ];
         %tmp.55 = getv function %tmp.54 :loadResource;
-        symbol [ Rez %tmp.57 48 39 42 ];
+        symbol [ Rez %tmp.57 54 39 42 ];
         %tmp.57 = getv ? :Rez;
-        symbol [ Fonts %tmp.58 48 43 48 ];
+        symbol [ Fonts %tmp.58 54 43 48 ];
         %tmp.58 = getv %tmp.57 :Fonts;
-        symbol [ ArvoSmall40 %tmp.59 48 49 60 ];
+        symbol [ ArvoSmall40 %tmp.59 54 49 60 ];
         %tmp.59 = getv %tmp.58 :ArvoSmall40;
         %tmp.60 = invoke %tmp.54 %tmp.55(%tmp.59);
         %tmp.61 = as %tmp.60 Graphics.FontType;
-        symbol [ Graphics %tmp.61 48 65 73 ];
-        symbol [ FontType %tmp.61 48 74 82 ];
-        symbol [ smallFont40 ? 48 4 15 ];
+        symbol [ Graphics %tmp.61 54 65 73 ];
+        symbol [ FontType %tmp.61 54 74 82 ];
+        symbol [ smallFont40 ? 54 4 15 ];
         putv self :smallFont40 %tmp.61;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 49 4 ]
-        symbol [ WatchUi %tmp.62 49 20 27 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 55 4 ]
+        symbol [ WatchUi %tmp.62 55 20 27 ];
         %tmp.62 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.63 49 28 40 ];
+        symbol [ loadResource %tmp.63 55 28 40 ];
         %tmp.63 = getv function %tmp.62 :loadResource;
-        symbol [ Rez %tmp.65 49 41 44 ];
+        symbol [ Rez %tmp.65 55 41 44 ];
         %tmp.65 = getv ? :Rez;
-        symbol [ Fonts %tmp.66 49 45 50 ];
+        symbol [ Fonts %tmp.66 55 45 50 ];
         %tmp.66 = getv %tmp.65 :Fonts;
-        symbol [ ArvoSmallBold %tmp.67 49 51 64 ];
+        symbol [ ArvoSmallBold %tmp.67 55 51 64 ];
         %tmp.67 = getv %tmp.66 :ArvoSmallBold;
         %tmp.68 = invoke %tmp.62 %tmp.63(%tmp.67);
         %tmp.69 = as %tmp.68 Graphics.FontType;
-        symbol [ Graphics %tmp.69 49 69 77 ];
-        symbol [ FontType %tmp.69 49 78 86 ];
-        symbol [ smallBoldFont ? 49 4 17 ];
+        symbol [ Graphics %tmp.69 55 69 77 ];
+        symbol [ FontType %tmp.69 55 78 86 ];
+        symbol [ smallBoldFont ? 55 4 17 ];
         putv self :smallBoldFont %tmp.69;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 52 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 58 4 ]
         %tmp.71 = 11;
         %tmp.70 = newa %tmp.71;
-        symbol [ digitImages ? 52 4 15 ];
+        symbol [ digitImages ? 58 4 15 ];
         putv self :digitImages %tmp.70;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 54 4 ]
-        symbol [ digitImages %tmp.72 54 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 60 4 ]
+        symbol [ digitImages %tmp.72 60 4 15 ];
         %tmp.72 = getv self :digitImages;
-        symbol [ Application %tmp.74 54 21 32 ];
+        symbol [ Application %tmp.74 60 21 32 ];
         %tmp.74 = getv ? :Application;
-        symbol [ loadResource %tmp.75 54 33 45 ];
+        symbol [ loadResource %tmp.75 60 33 45 ];
         %tmp.75 = getv function %tmp.74 :loadResource;
-        symbol [ Rez %tmp.77 54 46 49 ];
+        symbol [ Rez %tmp.77 60 46 49 ];
         %tmp.77 = getv ? :Rez;
-        symbol [ Drawables %tmp.78 54 50 59 ];
+        symbol [ Drawables %tmp.78 60 50 59 ];
         %tmp.78 = getv %tmp.77 :Drawables;
-        symbol [ block_0 %tmp.79 54 60 67 ];
+        symbol [ block_0 %tmp.79 60 60 67 ];
         %tmp.79 = getv %tmp.78 :block_0;
         %tmp.80 = invoke %tmp.74 %tmp.75(%tmp.79);
         %tmp.81 = as %tmp.80 BitmapResource;
-        symbol [ BitmapResource %tmp.81 54 72 86 ];
+        symbol [ BitmapResource %tmp.81 60 72 86 ];
         %tmp.82 = 0;
         aputv %tmp.72 %tmp.82 %tmp.81;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 55 4 ]
-        symbol [ digitImages %tmp.83 55 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 61 4 ]
+        symbol [ digitImages %tmp.83 61 4 15 ];
         %tmp.83 = getv self :digitImages;
-        symbol [ Application %tmp.85 55 21 32 ];
+        symbol [ Application %tmp.85 61 21 32 ];
         %tmp.85 = getv ? :Application;
-        symbol [ loadResource %tmp.86 55 33 45 ];
+        symbol [ loadResource %tmp.86 61 33 45 ];
         %tmp.86 = getv function %tmp.85 :loadResource;
-        symbol [ Rez %tmp.88 55 46 49 ];
+        symbol [ Rez %tmp.88 61 46 49 ];
         %tmp.88 = getv ? :Rez;
-        symbol [ Drawables %tmp.89 55 50 59 ];
+        symbol [ Drawables %tmp.89 61 50 59 ];
         %tmp.89 = getv %tmp.88 :Drawables;
-        symbol [ block_1 %tmp.90 55 60 67 ];
+        symbol [ block_1 %tmp.90 61 60 67 ];
         %tmp.90 = getv %tmp.89 :block_1;
         %tmp.91 = invoke %tmp.85 %tmp.86(%tmp.90);
         %tmp.92 = as %tmp.91 BitmapResource;
-        symbol [ BitmapResource %tmp.92 55 72 86 ];
+        symbol [ BitmapResource %tmp.92 61 72 86 ];
         %tmp.93 = 1;
         aputv %tmp.83 %tmp.93 %tmp.92;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 56 4 ]
-        symbol [ digitImages %tmp.94 56 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 62 4 ]
+        symbol [ digitImages %tmp.94 62 4 15 ];
         %tmp.94 = getv self :digitImages;
-        symbol [ Application %tmp.96 56 21 32 ];
+        symbol [ Application %tmp.96 62 21 32 ];
         %tmp.96 = getv ? :Application;
-        symbol [ loadResource %tmp.97 56 33 45 ];
+        symbol [ loadResource %tmp.97 62 33 45 ];
         %tmp.97 = getv function %tmp.96 :loadResource;
-        symbol [ Rez %tmp.99 56 46 49 ];
+        symbol [ Rez %tmp.99 62 46 49 ];
         %tmp.99 = getv ? :Rez;
-        symbol [ Drawables %tmp.100 56 50 59 ];
+        symbol [ Drawables %tmp.100 62 50 59 ];
         %tmp.100 = getv %tmp.99 :Drawables;
-        symbol [ block_2 %tmp.101 56 60 67 ];
+        symbol [ block_2 %tmp.101 62 60 67 ];
         %tmp.101 = getv %tmp.100 :block_2;
         %tmp.102 = invoke %tmp.96 %tmp.97(%tmp.101);
         %tmp.103 = as %tmp.102 BitmapResource;
-        symbol [ BitmapResource %tmp.103 56 72 86 ];
+        symbol [ BitmapResource %tmp.103 62 72 86 ];
         %tmp.104 = 2;
         aputv %tmp.94 %tmp.104 %tmp.103;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 57 4 ]
-        symbol [ digitImages %tmp.105 57 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 63 4 ]
+        symbol [ digitImages %tmp.105 63 4 15 ];
         %tmp.105 = getv self :digitImages;
-        symbol [ Application %tmp.107 57 21 32 ];
+        symbol [ Application %tmp.107 63 21 32 ];
         %tmp.107 = getv ? :Application;
-        symbol [ loadResource %tmp.108 57 33 45 ];
+        symbol [ loadResource %tmp.108 63 33 45 ];
         %tmp.108 = getv function %tmp.107 :loadResource;
-        symbol [ Rez %tmp.110 57 46 49 ];
+        symbol [ Rez %tmp.110 63 46 49 ];
         %tmp.110 = getv ? :Rez;
-        symbol [ Drawables %tmp.111 57 50 59 ];
+        symbol [ Drawables %tmp.111 63 50 59 ];
         %tmp.111 = getv %tmp.110 :Drawables;
-        symbol [ block_3 %tmp.112 57 60 67 ];
+        symbol [ block_3 %tmp.112 63 60 67 ];
         %tmp.112 = getv %tmp.111 :block_3;
         %tmp.113 = invoke %tmp.107 %tmp.108(%tmp.112);
         %tmp.114 = as %tmp.113 BitmapResource;
-        symbol [ BitmapResource %tmp.114 57 72 86 ];
+        symbol [ BitmapResource %tmp.114 63 72 86 ];
         %tmp.115 = 3;
         aputv %tmp.105 %tmp.115 %tmp.114;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 58 4 ]
-        symbol [ digitImages %tmp.116 58 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 64 4 ]
+        symbol [ digitImages %tmp.116 64 4 15 ];
         %tmp.116 = getv self :digitImages;
-        symbol [ Application %tmp.118 58 21 32 ];
+        symbol [ Application %tmp.118 64 21 32 ];
         %tmp.118 = getv ? :Application;
-        symbol [ loadResource %tmp.119 58 33 45 ];
+        symbol [ loadResource %tmp.119 64 33 45 ];
         %tmp.119 = getv function %tmp.118 :loadResource;
-        symbol [ Rez %tmp.121 58 46 49 ];
+        symbol [ Rez %tmp.121 64 46 49 ];
         %tmp.121 = getv ? :Rez;
-        symbol [ Drawables %tmp.122 58 50 59 ];
+        symbol [ Drawables %tmp.122 64 50 59 ];
         %tmp.122 = getv %tmp.121 :Drawables;
-        symbol [ block_4 %tmp.123 58 60 67 ];
+        symbol [ block_4 %tmp.123 64 60 67 ];
         %tmp.123 = getv %tmp.122 :block_4;
         %tmp.124 = invoke %tmp.118 %tmp.119(%tmp.123);
         %tmp.125 = as %tmp.124 BitmapResource;
-        symbol [ BitmapResource %tmp.125 58 72 86 ];
+        symbol [ BitmapResource %tmp.125 64 72 86 ];
         %tmp.126 = 4;
         aputv %tmp.116 %tmp.126 %tmp.125;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 59 4 ]
-        symbol [ digitImages %tmp.127 59 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 65 4 ]
+        symbol [ digitImages %tmp.127 65 4 15 ];
         %tmp.127 = getv self :digitImages;
-        symbol [ Application %tmp.129 59 21 32 ];
+        symbol [ Application %tmp.129 65 21 32 ];
         %tmp.129 = getv ? :Application;
-        symbol [ loadResource %tmp.130 59 33 45 ];
+        symbol [ loadResource %tmp.130 65 33 45 ];
         %tmp.130 = getv function %tmp.129 :loadResource;
-        symbol [ Rez %tmp.132 59 46 49 ];
+        symbol [ Rez %tmp.132 65 46 49 ];
         %tmp.132 = getv ? :Rez;
-        symbol [ Drawables %tmp.133 59 50 59 ];
+        symbol [ Drawables %tmp.133 65 50 59 ];
         %tmp.133 = getv %tmp.132 :Drawables;
-        symbol [ block_5 %tmp.134 59 60 67 ];
+        symbol [ block_5 %tmp.134 65 60 67 ];
         %tmp.134 = getv %tmp.133 :block_5;
         %tmp.135 = invoke %tmp.129 %tmp.130(%tmp.134);
         %tmp.136 = as %tmp.135 BitmapResource;
-        symbol [ BitmapResource %tmp.136 59 72 86 ];
+        symbol [ BitmapResource %tmp.136 65 72 86 ];
         %tmp.137 = 5;
         aputv %tmp.127 %tmp.137 %tmp.136;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 60 4 ]
-        symbol [ digitImages %tmp.138 60 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 66 4 ]
+        symbol [ digitImages %tmp.138 66 4 15 ];
         %tmp.138 = getv self :digitImages;
-        symbol [ Application %tmp.140 60 21 32 ];
+        symbol [ Application %tmp.140 66 21 32 ];
         %tmp.140 = getv ? :Application;
-        symbol [ loadResource %tmp.141 60 33 45 ];
+        symbol [ loadResource %tmp.141 66 33 45 ];
         %tmp.141 = getv function %tmp.140 :loadResource;
-        symbol [ Rez %tmp.143 60 46 49 ];
+        symbol [ Rez %tmp.143 66 46 49 ];
         %tmp.143 = getv ? :Rez;
-        symbol [ Drawables %tmp.144 60 50 59 ];
+        symbol [ Drawables %tmp.144 66 50 59 ];
         %tmp.144 = getv %tmp.143 :Drawables;
-        symbol [ block_6 %tmp.145 60 60 67 ];
+        symbol [ block_6 %tmp.145 66 60 67 ];
         %tmp.145 = getv %tmp.144 :block_6;
         %tmp.146 = invoke %tmp.140 %tmp.141(%tmp.145);
         %tmp.147 = as %tmp.146 BitmapResource;
-        symbol [ BitmapResource %tmp.147 60 72 86 ];
+        symbol [ BitmapResource %tmp.147 66 72 86 ];
         %tmp.148 = 6;
         aputv %tmp.138 %tmp.148 %tmp.147;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 61 4 ]
-        symbol [ digitImages %tmp.149 61 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 67 4 ]
+        symbol [ digitImages %tmp.149 67 4 15 ];
         %tmp.149 = getv self :digitImages;
-        symbol [ Application %tmp.151 61 21 32 ];
+        symbol [ Application %tmp.151 67 21 32 ];
         %tmp.151 = getv ? :Application;
-        symbol [ loadResource %tmp.152 61 33 45 ];
+        symbol [ loadResource %tmp.152 67 33 45 ];
         %tmp.152 = getv function %tmp.151 :loadResource;
-        symbol [ Rez %tmp.154 61 46 49 ];
+        symbol [ Rez %tmp.154 67 46 49 ];
         %tmp.154 = getv ? :Rez;
-        symbol [ Drawables %tmp.155 61 50 59 ];
+        symbol [ Drawables %tmp.155 67 50 59 ];
         %tmp.155 = getv %tmp.154 :Drawables;
-        symbol [ block_7 %tmp.156 61 60 67 ];
+        symbol [ block_7 %tmp.156 67 60 67 ];
         %tmp.156 = getv %tmp.155 :block_7;
         %tmp.157 = invoke %tmp.151 %tmp.152(%tmp.156);
         %tmp.158 = as %tmp.157 BitmapResource;
-        symbol [ BitmapResource %tmp.158 61 72 86 ];
+        symbol [ BitmapResource %tmp.158 67 72 86 ];
         %tmp.159 = 7;
         aputv %tmp.149 %tmp.159 %tmp.158;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 62 4 ]
-        symbol [ digitImages %tmp.160 62 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 68 4 ]
+        symbol [ digitImages %tmp.160 68 4 15 ];
         %tmp.160 = getv self :digitImages;
-        symbol [ Application %tmp.162 62 21 32 ];
+        symbol [ Application %tmp.162 68 21 32 ];
         %tmp.162 = getv ? :Application;
-        symbol [ loadResource %tmp.163 62 33 45 ];
+        symbol [ loadResource %tmp.163 68 33 45 ];
         %tmp.163 = getv function %tmp.162 :loadResource;
-        symbol [ Rez %tmp.165 62 46 49 ];
+        symbol [ Rez %tmp.165 68 46 49 ];
         %tmp.165 = getv ? :Rez;
-        symbol [ Drawables %tmp.166 62 50 59 ];
+        symbol [ Drawables %tmp.166 68 50 59 ];
         %tmp.166 = getv %tmp.165 :Drawables;
-        symbol [ block_8 %tmp.167 62 60 67 ];
+        symbol [ block_8 %tmp.167 68 60 67 ];
         %tmp.167 = getv %tmp.166 :block_8;
         %tmp.168 = invoke %tmp.162 %tmp.163(%tmp.167);
         %tmp.169 = as %tmp.168 BitmapResource;
-        symbol [ BitmapResource %tmp.169 62 72 86 ];
+        symbol [ BitmapResource %tmp.169 68 72 86 ];
         %tmp.170 = 8;
         aputv %tmp.160 %tmp.170 %tmp.169;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 63 4 ]
-        symbol [ digitImages %tmp.171 63 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 69 4 ]
+        symbol [ digitImages %tmp.171 69 4 15 ];
         %tmp.171 = getv self :digitImages;
-        symbol [ Application %tmp.173 63 21 32 ];
+        symbol [ Application %tmp.173 69 21 32 ];
         %tmp.173 = getv ? :Application;
-        symbol [ loadResource %tmp.174 63 33 45 ];
+        symbol [ loadResource %tmp.174 69 33 45 ];
         %tmp.174 = getv function %tmp.173 :loadResource;
-        symbol [ Rez %tmp.176 63 46 49 ];
+        symbol [ Rez %tmp.176 69 46 49 ];
         %tmp.176 = getv ? :Rez;
-        symbol [ Drawables %tmp.177 63 50 59 ];
+        symbol [ Drawables %tmp.177 69 50 59 ];
         %tmp.177 = getv %tmp.176 :Drawables;
-        symbol [ block_9 %tmp.178 63 60 67 ];
+        symbol [ block_9 %tmp.178 69 60 67 ];
         %tmp.178 = getv %tmp.177 :block_9;
         %tmp.179 = invoke %tmp.173 %tmp.174(%tmp.178);
         %tmp.180 = as %tmp.179 BitmapResource;
-        symbol [ BitmapResource %tmp.180 63 72 86 ];
+        symbol [ BitmapResource %tmp.180 69 72 86 ];
         %tmp.181 = 9;
         aputv %tmp.171 %tmp.181 %tmp.180;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 64 4 ]
-        symbol [ digitImages %tmp.182 64 4 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 70 4 ]
+        symbol [ digitImages %tmp.182 70 4 15 ];
         %tmp.182 = getv self :digitImages;
-        symbol [ Application %tmp.184 64 22 33 ];
+        symbol [ Application %tmp.184 70 22 33 ];
         %tmp.184 = getv ? :Application;
-        symbol [ loadResource %tmp.185 64 34 46 ];
+        symbol [ loadResource %tmp.185 70 34 46 ];
         %tmp.185 = getv function %tmp.184 :loadResource;
-        symbol [ Rez %tmp.187 64 47 50 ];
+        symbol [ Rez %tmp.187 70 47 50 ];
         %tmp.187 = getv ? :Rez;
-        symbol [ Drawables %tmp.188 64 51 60 ];
+        symbol [ Drawables %tmp.188 70 51 60 ];
         %tmp.188 = getv %tmp.187 :Drawables;
-        symbol [ block_colon %tmp.189 64 61 72 ];
+        symbol [ block_colon %tmp.189 70 61 72 ];
         %tmp.189 = getv %tmp.188 :block_colon;
         %tmp.190 = invoke %tmp.184 %tmp.185(%tmp.189);
         %tmp.191 = as %tmp.190 BitmapResource;
-        symbol [ BitmapResource %tmp.191 64 77 91 ];
+        symbol [ BitmapResource %tmp.191 70 77 91 ];
         %tmp.192 = 10;
         aputv %tmp.182 %tmp.192 %tmp.191;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_37_22_67_0_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_43_22_73_0_stop:
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 70; @symbol_functiondef = [onLayout,70,13,21]; @symbol_param<0> = [dc,70,22,24]; @symbol_param<0>_type<0> = [Dc,70,28,30]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 76; @symbol_functiondef = [onLayout,76,13,21]; @symbol_param<0> = [dc,76,22,24]; @symbol_param<0>_type<0> = [Dc,76,28,30]; ]
     function onLayout(dc as Dc) as Void {
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 77; @symbol_functiondef = [onShow,77,13,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 83; @symbol_functiondef = [onShow,83,13,19]; ]
     function onShow() as Void {
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 81; @symbol_functiondef = [onUpdate,81,9,17]; @symbol_param<0> = [dc,81,18,20]; @symbol_param<0>_type<0> = [Dc,81,24,26]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 87; @symbol_functiondef = [onUpdate,87,9,17]; @symbol_param<0> = [dc,87,18,20]; @symbol_param<0>_type<0> = [Dc,87,24,26]; ]
     function onUpdate(dc as Dc) as Void {
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_81_36_134_0_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 84 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_87_36_164_0_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 90 4 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 84 4 6 ];
-        symbol [ setColor %tmp.2 84 7 15 ];
+        symbol [ dc %tmp.1 90 4 6 ];
+        symbol [ setColor %tmp.2 90 7 15 ];
         %tmp.2 = getv function %tmp.1 :setColor;
-        symbol [ Graphics %tmp.3 84 16 24 ];
+        symbol [ Graphics %tmp.3 90 16 24 ];
         %tmp.3 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.4 84 25 36 ];
+        symbol [ COLOR_BLACK %tmp.4 90 25 36 ];
         %tmp.4 = getv %tmp.3 :COLOR_BLACK;
-        symbol [ Graphics %tmp.5 84 38 46 ];
+        symbol [ Graphics %tmp.5 90 38 46 ];
         %tmp.5 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.6 84 47 58 ];
+        symbol [ COLOR_BLACK %tmp.6 90 47 58 ];
         %tmp.6 = getv %tmp.5 :COLOR_BLACK;
         invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 85 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 91 4 ]
         %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 85 4 6 ];
-        symbol [ clear %tmp.8 85 7 12 ];
+        symbol [ dc %tmp.7 91 4 6 ];
+        symbol [ clear %tmp.8 91 7 12 ];
         %tmp.8 = getv function %tmp.7 :clear;
         invoke %tmp.7 %tmp.8();
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 87 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 93 4 ]
         %tmp.9 = lgetv %dc;
-        symbol [ dc %tmp.9 87 4 6 ];
-        symbol [ drawBitmap %tmp.10 87 7 17 ];
+        symbol [ dc %tmp.9 93 4 6 ];
+        symbol [ drawBitmap %tmp.10 93 7 17 ];
         %tmp.10 = getv function %tmp.9 :drawBitmap;
         %tmp.11 = 0;
         %tmp.12 = 0;
-        symbol [ backgroundImage %tmp.14 87 23 38 ];
+        symbol [ backgroundImage %tmp.14 93 23 38 ];
         %tmp.14 = getv ? :backgroundImage;
         invoke %tmp.9 %tmp.10(%tmp.11, %tmp.12, %tmp.14);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 90 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 96 4 ]
         %tmp.15 = self;
-        symbol [ drawTime %tmp.16 90 4 12 ];
+        symbol [ drawTime %tmp.16 96 4 12 ];
         %tmp.16 = getv function %tmp.15 :drawTime;
         %tmp.17 = lgetv %dc;
-        symbol [ dc %tmp.17 90 13 15 ];
+        symbol [ dc %tmp.17 96 13 15 ];
         %tmp.18 = "12:34";
         invoke %tmp.15 %tmp.16(%tmp.17, %tmp.18);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 92 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 98 4 ]
         %tmp.19 = lgetv %dc;
-        symbol [ dc %tmp.19 92 4 6 ];
-        symbol [ drawBitmap %tmp.20 92 7 17 ];
+        symbol [ dc %tmp.19 98 4 6 ];
+        symbol [ drawBitmap %tmp.20 98 7 17 ];
         %tmp.20 = getv function %tmp.19 :drawBitmap;
-        %tmp.21 = 100;
-        %tmp.22 = 310;
-        symbol [ calsIcon %tmp.24 92 28 36 ];
+        %tmp.21 = 105;
+        %tmp.22 = 295;
+        symbol [ calsIcon %tmp.24 98 28 36 ];
         %tmp.24 = getv ? :calsIcon;
         invoke %tmp.19 %tmp.20(%tmp.21, %tmp.22, %tmp.24);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 93 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 99 4 ]
         %tmp.25 = lgetv %dc;
-        symbol [ dc %tmp.25 93 4 6 ];
-        symbol [ drawBitmap %tmp.26 93 7 17 ];
+        symbol [ dc %tmp.25 99 4 6 ];
+        symbol [ drawBitmap %tmp.26 99 7 17 ];
         %tmp.26 = getv function %tmp.25 :drawBitmap;
-        %tmp.27 = 200;
-        %tmp.28 = 310;
-        symbol [ hrIcon %tmp.30 93 28 34 ];
+        %tmp.27 = 205;
+        %tmp.28 = 295;
+        symbol [ hrIcon %tmp.30 99 28 34 ];
         %tmp.30 = getv ? :hrIcon;
         invoke %tmp.25 %tmp.26(%tmp.27, %tmp.28, %tmp.30);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 94 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 100 4 ]
         %tmp.31 = lgetv %dc;
-        symbol [ dc %tmp.31 94 4 6 ];
-        symbol [ drawBitmap %tmp.32 94 7 17 ];
+        symbol [ dc %tmp.31 100 4 6 ];
+        symbol [ drawBitmap %tmp.32 100 7 17 ];
         %tmp.32 = getv function %tmp.31 :drawBitmap;
-        %tmp.33 = 300;
-        %tmp.34 = 310;
-        symbol [ stepsIcon %tmp.36 94 28 37 ];
+        %tmp.33 = 310;
+        %tmp.34 = 295;
+        symbol [ stepsIcon %tmp.36 100 28 37 ];
         %tmp.36 = getv ? :stepsIcon;
         invoke %tmp.31 %tmp.32(%tmp.33, %tmp.34, %tmp.36);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 96 4 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 102 4 ]
         %tmp.37 = lgetv %dc;
-        symbol [ dc %tmp.37 96 4 6 ];
-        symbol [ setColor %tmp.38 96 7 15 ];
+        symbol [ dc %tmp.37 102 4 6 ];
+        symbol [ setColor %tmp.38 102 7 15 ];
         %tmp.38 = getv function %tmp.37 :setColor;
-        symbol [ Graphics %tmp.39 96 16 24 ];
+        symbol [ Graphics %tmp.39 102 16 24 ];
         %tmp.39 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.40 96 25 36 ];
+        symbol [ COLOR_WHITE %tmp.40 102 25 36 ];
         %tmp.40 = getv %tmp.39 :COLOR_WHITE;
-        symbol [ Graphics %tmp.41 96 38 46 ];
+        symbol [ Graphics %tmp.41 102 38 46 ];
         %tmp.41 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.42 96 47 64 ];
+        symbol [ COLOR_TRANSPARENT %tmp.42 102 47 64 ];
         %tmp.42 = getv %tmp.41 :COLOR_TRANSPARENT;
         invoke %tmp.37 %tmp.38(%tmp.40, %tmp.42);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 98 4 ]
-        symbol [ Toybox %tmp.44 98 18 24 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 104 4 ]
+        symbol [ Toybox %tmp.44 104 18 24 ];
         %tmp.44 = getv ? :Toybox;
-        symbol [ Activity %tmp.45 98 25 33 ];
+        symbol [ Activity %tmp.45 104 25 33 ];
         %tmp.45 = getv %tmp.44 :Activity;
-        symbol [ getActivityInfo %tmp.46 98 34 49 ];
+        symbol [ getActivityInfo %tmp.46 104 34 49 ];
         %tmp.46 = getv function %tmp.45 :getActivityInfo;
         %tmp.47 = invoke %tmp.45 %tmp.46();
-        symbol [ currentInfo ? 98 4 15 ];
+        symbol [ currentInfo ? 104 4 15 ];
         putv self :currentInfo %tmp.47;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 99 4 ]
-        symbol [ ActivityMonitor %tmp.48 99 14 29 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 105 4 ]
+        symbol [ ActivityMonitor %tmp.48 105 14 29 ];
         %tmp.48 = getm $.Toybox.ActivityMonitor;
-        symbol [ getInfo %tmp.49 99 30 37 ];
+        symbol [ getInfo %tmp.49 105 30 37 ];
         %tmp.49 = getv function %tmp.48 :getInfo;
         %tmp.50 = invoke %tmp.48 %tmp.49();
-        symbol [ actInfo ? 99 4 11 ];
+        symbol [ actInfo ? 105 4 11 ];
         putv self :actInfo %tmp.50;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 100 4 ]
-        symbol [ Toybox %tmp.52 100 18 24 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 106 4 ]
+        symbol [ Toybox %tmp.52 106 18 24 ];
         %tmp.52 = getv ? :Toybox;
-        symbol [ Weather %tmp.53 100 25 32 ];
+        symbol [ Weather %tmp.53 106 25 32 ];
         %tmp.53 = getv %tmp.52 :Weather;
-        symbol [ getCurrentConditions %tmp.54 100 33 53 ];
+        symbol [ getCurrentConditions %tmp.54 106 33 53 ];
         %tmp.54 = getv function %tmp.53 :getCurrentConditions;
         %tmp.55 = invoke %tmp.53 %tmp.54();
-        symbol [ weatherInfo ? 100 4 15 ];
+        symbol [ weatherInfo ? 106 4 15 ];
         putv self :weatherInfo %tmp.55;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 102 4 ]
-        %tmp.56 = lgetv %dc;
-        symbol [ dc %tmp.56 102 4 6 ];
-        symbol [ drawText %tmp.57 102 7 15 ];
-        %tmp.57 = getv function %tmp.56 :drawText;
-        %tmp.58 = 223;
-        %tmp.59 = 75;
-        symbol [ smallFont %tmp.61 102 25 34 ];
-        %tmp.61 = getv ? :smallFont;
-        %tmp.62 = self;
-        symbol [ getShortDate %tmp.63 102 36 48 ];
-        %tmp.63 = getv function %tmp.62 :getShortDate;
-        %tmp.64 = invoke %tmp.62 %tmp.63();
-        symbol [ Graphics %tmp.65 102 52 60 ];
-        %tmp.65 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.66 102 61 80 ];
-        %tmp.66 = getv %tmp.65 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.56 %tmp.57(%tmp.58, %tmp.59, %tmp.61, %tmp.64, %tmp.66);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 104 4 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_4_108_4_if_stmt:
-        symbol [ weatherInfo %tmp.68 104 8 19 ];
-        %tmp.68 = getv ? :weatherInfo;
-        %tmp.69 = null;
-        %tmp.70 = ne %tmp.68 %tmp.69;
-        bf %tmp.70 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_4_108_4_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_4_108_4_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_29_108_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 105 8 ]
-        symbol [ weatherInfo %tmp.72 105 22 33 ];
-        %tmp.72 = getv ? :weatherInfo;
-        %tmp.73 = as %tmp.72 { (!Null) };
-        symbol [ temperature %tmp.74 105 34 45 ];
-        %tmp.74 = getv %tmp.73 :temperature;
-        symbol [ currentTemp ? 105 8 19 ];
-        putv self :currentTemp %tmp.74;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 106 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_29_108_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_29_108_4_stop" ]
-        %tempString.1 = local;
-        symbol [ tempString %tempString.1 106 12 22 ];
-        %tmp.75 = self;
-        symbol [ formatTempF %tmp.76 106 25 36 ];
-        %tmp.76 = getv function %tmp.75 :formatTempF;
-        symbol [ currentTemp %tmp.78 106 37 48 ];
-        %tmp.78 = getv ? :currentTemp;
-        %tmp.79 = invoke %tmp.75 %tmp.76(%tmp.78);
-        lputv %tempString.1 %tmp.79;
-        symbol [ tempString %tempString.1 106 12 22 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 107 8 ]
-        %tmp.80 = lgetv %dc;
-        symbol [ dc %tmp.80 107 8 10 ];
-        symbol [ drawText %tmp.81 107 11 19 ];
-        %tmp.81 = getv function %tmp.80 :drawText;
-        %tmp.82 = 223;
-        %tmp.83 = 20;
-        symbol [ smallFont %tmp.85 107 29 38 ];
-        %tmp.85 = getv ? :smallFont;
-        %tmp.86 = lgetv %tempString.1;
-        symbol [ tempString %tmp.86 107 40 50 ];
-        symbol [ Graphics %tmp.87 107 52 60 ];
-        %tmp.87 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.88 107 61 80 ];
-        %tmp.88 = getv %tmp.87 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.80 %tmp.81(%tmp.82, %tmp.83, %tmp.85, %tmp.86, %tmp.88);
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_29_108_4_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_4_108_4_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_104_4_108_4_if_end:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 110 4 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_4_116_4_if_stmt:
-        symbol [ actInfo %tmp.90 110 8 15 ];
-        %tmp.90 = getv ? :actInfo;
-        symbol [ calories %tmp.91 110 16 24 ];
-        %tmp.91 = getv %tmp.90 :calories;
-        %tmp.92 = null;
-        %tmp.93 = ne %tmp.91 %tmp.92;
-        bf %tmp.93 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_4_116_4_if_else_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_4_116_4_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_34_114_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 111 8 ]
-        symbol [ actInfo %tmp.95 111 22 29 ];
-        %tmp.95 = getv ? :actInfo;
-        symbol [ calories %tmp.96 111 30 38 ];
-        %tmp.96 = getv %tmp.95 :calories;
-        symbol [ currentCals ? 111 8 19 ];
-        putv self :currentCals %tmp.96;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 112 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_34_114_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_34_114_4_stop" ]
-        %calsString.2 = local;
-        symbol [ calsString %calsString.2 112 12 22 ];
-        %tmp.97 = self;
-        symbol [ formatNumberK %tmp.98 112 25 38 ];
-        %tmp.98 = getv function %tmp.97 :formatNumberK;
-        symbol [ currentCals %tmp.100 112 39 50 ];
-        %tmp.100 = getv ? :currentCals;
-        %tmp.101 = invoke %tmp.97 %tmp.98(%tmp.100);
-        lputv %calsString.2 %tmp.101;
-        symbol [ calsString %calsString.2 112 12 22 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 113 8 ]
-        %tmp.102 = lgetv %dc;
-        symbol [ dc %tmp.102 113 8 10 ];
-        symbol [ drawText %tmp.103 113 11 19 ];
-        %tmp.103 = getv function %tmp.102 :drawText;
-        %tmp.104 = 123;
-        %tmp.105 = 360;
-        symbol [ smallFont40 %tmp.107 113 30 41 ];
-        %tmp.107 = getv ? :smallFont40;
-        %tmp.108 = lgetv %calsString.2;
-        symbol [ calsString %tmp.108 113 43 53 ];
-        symbol [ Graphics %tmp.109 113 55 63 ];
-        %tmp.109 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.110 113 64 83 ];
-        %tmp.110 = getv %tmp.109 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.102 %tmp.103(%tmp.104, %tmp.105, %tmp.107, %tmp.108, %tmp.110);
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_34_114_4_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_4_116_4_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_4_116_4_if_else_false:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_114_11_116_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 107 4 ]
+        symbol [ Toybox %tmp.57 107 17 23 ];
+        %tmp.57 = getv ? :Toybox;
+        symbol [ System %tmp.58 107 24 30 ];
+        %tmp.58 = getv %tmp.57 :System;
+        symbol [ getSystemStats %tmp.59 107 31 45 ];
+        %tmp.59 = getv function %tmp.58 :getSystemStats;
+        %tmp.60 = invoke %tmp.58 %tmp.59();
+        symbol [ systemInfo ? 107 4 14 ];
+        putv self :systemInfo %tmp.60;
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 109 4 ]
+        %tmp.61 = lgetv %dc;
+        symbol [ dc %tmp.61 109 4 6 ];
+        symbol [ drawText %tmp.62 109 7 15 ];
+        %tmp.62 = getv function %tmp.61 :drawText;
+        %tmp.63 = 220;
+        %tmp.64 = 75;
+        symbol [ smallFont %tmp.66 109 25 34 ];
+        %tmp.66 = getv ? :smallFont;
+        %tmp.67 = self;
+        symbol [ getShortDate %tmp.68 109 36 48 ];
+        %tmp.68 = getv function %tmp.67 :getShortDate;
+        %tmp.69 = invoke %tmp.67 %tmp.68();
+        symbol [ Graphics %tmp.70 109 52 60 ];
+        %tmp.70 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_RIGHT %tmp.71 109 61 79 ];
+        %tmp.71 = getv %tmp.70 :TEXT_JUSTIFY_RIGHT;
+        invoke %tmp.61 %tmp.62(%tmp.63, %tmp.64, %tmp.66, %tmp.69, %tmp.71);
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 111 4 ]
+        %tmp.72 = lgetv %dc;
+        symbol [ dc %tmp.72 111 4 6 ];
+        symbol [ setColor %tmp.73 111 7 15 ];
+        %tmp.73 = getv function %tmp.72 :setColor;
+        symbol [ Graphics %tmp.74 111 16 24 ];
+        %tmp.74 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.75 111 25 36 ];
+        %tmp.75 = getv %tmp.74 :COLOR_BLACK;
+        symbol [ Graphics %tmp.76 111 38 46 ];
+        %tmp.76 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.77 111 47 64 ];
+        %tmp.77 = getv %tmp.76 :COLOR_TRANSPARENT;
+        invoke %tmp.72 %tmp.73(%tmp.75, %tmp.77);
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 113 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_4_116_4_if_stmt:
+        symbol [ systemInfo %tmp.79 113 8 18 ];
+        %tmp.79 = getv ? :systemInfo;
+        %tmp.80 = null;
+        %tmp.81 = ne %tmp.79 %tmp.80;
+        bf %tmp.81 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_4_116_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_4_116_4_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_28_116_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 114 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_28_116_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_28_116_4_stop" ]
+        %battString.1 = local;
+        symbol [ battString %battString.1 114 12 22 ];
+        symbol [ systemInfo %tmp.83 114 25 35 ];
+        %tmp.83 = getv ? :systemInfo;
+        %tmp.84 = as %tmp.83 { (!Null) };
+        symbol [ battery %tmp.85 114 36 43 ];
+        %tmp.85 = getv %tmp.84 :battery;
+        symbol [ toNumber %tmp.86 114 44 52 ];
+        %tmp.86 = getv function %tmp.85 :toNumber;
+        %tmp.87 = invoke %tmp.85 %tmp.86();
+        symbol [ toString %tmp.88 114 55 63 ];
+        %tmp.88 = getv function %tmp.87 :toString;
+        %tmp.89 = invoke %tmp.87 %tmp.88();
+        %tmp.90 = "%";
+        %tmp.91 = add %tmp.89 %tmp.90;
+        lputv %battString.1 %tmp.91;
+        symbol [ battString %battString.1 114 12 22 ];
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 115 8 ]
-        symbol [ System %tmp.111 115 8 14 ];
-        %tmp.111 = getm $.Toybox.System;
-        symbol [ println %tmp.112 115 15 22 ];
-        %tmp.112 = getv function %tmp.111 :println;
-        %tmp.113 = "Steps is Null!";
-        invoke %tmp.111 %tmp.112(%tmp.113);
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_114_11_116_4_stop:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_110_4_116_4_if_end:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 118 8 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_8_124_4_if_stmt:
-        symbol [ currentInfo %tmp.115 118 12 23 ];
-        %tmp.115 = getv ? :currentInfo;
-        symbol [ currentHeartRate %tmp.116 118 24 40 ];
-        %tmp.116 = getv %tmp.115 :currentHeartRate;
-        %tmp.117 = null;
-        %tmp.118 = ne %tmp.116 %tmp.117;
-        bf %tmp.118 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_8_124_4_if_else_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_8_124_4_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_50_122_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 119 8 ]
-        symbol [ currentInfo %tmp.120 119 20 31 ];
-        %tmp.120 = getv ? :currentInfo;
-        symbol [ currentHeartRate %tmp.121 119 32 48 ];
-        %tmp.121 = getv %tmp.120 :currentHeartRate;
-        symbol [ currentHR ? 119 8 17 ];
-        putv self :currentHR %tmp.121;
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 120 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_50_122_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_50_122_4_stop" ]
-        %hrString.3 = local;
-        symbol [ hrString %hrString.3 120 12 20 ];
-        symbol [ currentHR %tmp.123 120 23 32 ];
-        %tmp.123 = getv ? :currentHR;
-        symbol [ toString %tmp.124 120 33 41 ];
-        %tmp.124 = getv function %tmp.123 :toString;
-        %tmp.125 = invoke %tmp.123 %tmp.124();
-        lputv %hrString.3 %tmp.125;
-        symbol [ hrString %hrString.3 120 12 20 ];
+        %tmp.92 = lgetv %dc;
+        symbol [ dc %tmp.92 115 8 10 ];
+        symbol [ drawText %tmp.93 115 11 19 ];
+        %tmp.93 = getv function %tmp.92 :drawText;
+        %tmp.94 = 230;
+        %tmp.95 = 405;
+        symbol [ smallFont %tmp.97 115 30 39 ];
+        %tmp.97 = getv ? :smallFont;
+        %tmp.98 = lgetv %battString.1;
+        symbol [ battString %tmp.98 115 41 51 ];
+        symbol [ Graphics %tmp.99 115 53 61 ];
+        %tmp.99 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.100 115 62 79 ];
+        %tmp.100 = getv %tmp.99 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.92 %tmp.93(%tmp.94, %tmp.95, %tmp.97, %tmp.98, %tmp.100);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_28_116_4_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_4_116_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_113_4_116_4_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 118 4 ]
+        %tmp.101 = lgetv %dc;
+        symbol [ dc %tmp.101 118 4 6 ];
+        symbol [ setColor %tmp.102 118 7 15 ];
+        %tmp.102 = getv function %tmp.101 :setColor;
+        symbol [ Graphics %tmp.103 118 16 24 ];
+        %tmp.103 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.104 118 25 36 ];
+        %tmp.104 = getv %tmp.103 :COLOR_WHITE;
+        symbol [ Graphics %tmp.105 118 38 46 ];
+        %tmp.105 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.106 118 47 64 ];
+        %tmp.106 = getv %tmp.105 :COLOR_TRANSPARENT;
+        invoke %tmp.101 %tmp.102(%tmp.104, %tmp.106);
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 120 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_4_124_4_if_stmt:
+        symbol [ weatherInfo %tmp.108 120 8 19 ];
+        %tmp.108 = getv ? :weatherInfo;
+        %tmp.109 = null;
+        %tmp.110 = ne %tmp.108 %tmp.109;
+        bf %tmp.110 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_4_124_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_4_124_4_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_29_124_4_start:
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 121 8 ]
-        %tmp.126 = lgetv %dc;
-        symbol [ dc %tmp.126 121 8 10 ];
-        symbol [ drawText %tmp.127 121 11 19 ];
-        %tmp.127 = getv function %tmp.126 :drawText;
-        %tmp.128 = 223;
-        %tmp.129 = 360;
-        symbol [ smallFont40 %tmp.131 121 30 41 ];
-        %tmp.131 = getv ? :smallFont40;
-        %tmp.132 = lgetv %hrString.3;
-        symbol [ hrString %tmp.132 121 43 51 ];
-        symbol [ Graphics %tmp.133 121 53 61 ];
-        %tmp.133 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.134 121 62 81 ];
-        %tmp.134 = getv %tmp.133 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.126 %tmp.127(%tmp.128, %tmp.129, %tmp.131, %tmp.132, %tmp.134);
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_50_122_4_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_8_124_4_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_8_124_4_if_else_false:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_122_11_124_4_start:
+        symbol [ weatherInfo %tmp.112 121 22 33 ];
+        %tmp.112 = getv ? :weatherInfo;
+        %tmp.113 = as %tmp.112 { (!Null) };
+        symbol [ temperature %tmp.114 121 34 45 ];
+        %tmp.114 = getv %tmp.113 :temperature;
+        symbol [ currentTemp ? 121 8 19 ];
+        putv self :currentTemp %tmp.114;
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 122 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_29_124_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_29_124_4_stop" ]
+        %tempString.2 = local;
+        symbol [ tempString %tempString.2 122 12 22 ];
+        %tmp.115 = self;
+        symbol [ formatTempF %tmp.116 122 25 36 ];
+        %tmp.116 = getv function %tmp.115 :formatTempF;
+        symbol [ currentTemp %tmp.118 122 37 48 ];
+        %tmp.118 = getv ? :currentTemp;
+        %tmp.119 = invoke %tmp.115 %tmp.116(%tmp.118);
+        lputv %tempString.2 %tmp.119;
+        symbol [ tempString %tempString.2 122 12 22 ];
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 123 8 ]
-        symbol [ System %tmp.135 123 8 14 ];
-        %tmp.135 = getm $.Toybox.System;
-        symbol [ println %tmp.136 123 15 22 ];
-        %tmp.136 = getv function %tmp.135 :println;
-        %tmp.137 = "Heart rate is Null!";
-        invoke %tmp.135 %tmp.136(%tmp.137);
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_122_11_124_4_stop:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_118_8_124_4_if_end:
+        %tmp.120 = lgetv %dc;
+        symbol [ dc %tmp.120 123 8 10 ];
+        symbol [ drawText %tmp.121 123 11 19 ];
+        %tmp.121 = getv function %tmp.120 :drawText;
+        %tmp.122 = 220;
+        %tmp.123 = 20;
+        symbol [ smallFont %tmp.125 123 29 38 ];
+        %tmp.125 = getv ? :smallFont;
+        %tmp.126 = lgetv %tempString.2;
+        symbol [ tempString %tmp.126 123 40 50 ];
+        symbol [ Graphics %tmp.127 123 52 60 ];
+        %tmp.127 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_RIGHT %tmp.128 123 61 79 ];
+        %tmp.128 = getv %tmp.127 :TEXT_JUSTIFY_RIGHT;
+        invoke %tmp.120 %tmp.121(%tmp.122, %tmp.123, %tmp.125, %tmp.126, %tmp.128);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_29_124_4_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_4_124_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_120_4_124_4_if_end:
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 126 4 ]
 C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_4_132_4_if_stmt:
-        symbol [ actInfo %tmp.139 126 8 15 ];
-        %tmp.139 = getv ? :actInfo;
-        symbol [ steps %tmp.140 126 16 21 ];
-        %tmp.140 = getv %tmp.139 :steps;
-        %tmp.141 = null;
-        %tmp.142 = ne %tmp.140 %tmp.141;
-        bf %tmp.142 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_4_132_4_if_else_false;
+        symbol [ actInfo %tmp.130 126 8 15 ];
+        %tmp.130 = getv ? :actInfo;
+        symbol [ calories %tmp.131 126 16 24 ];
+        %tmp.131 = getv %tmp.130 :calories;
+        %tmp.132 = null;
+        %tmp.133 = ne %tmp.131 %tmp.132;
+        bf %tmp.133 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_4_132_4_if_else_false;
 C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_4_132_4_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_31_130_4_start:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_34_130_4_start:
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 127 8 ]
-        symbol [ actInfo %tmp.144 127 23 30 ];
-        %tmp.144 = getv ? :actInfo;
-        symbol [ steps %tmp.145 127 31 36 ];
-        %tmp.145 = getv %tmp.144 :steps;
-        symbol [ currentSteps ? 127 8 20 ];
-        putv self :currentSteps %tmp.145;
+        symbol [ actInfo %tmp.135 127 22 29 ];
+        %tmp.135 = getv ? :actInfo;
+        symbol [ calories %tmp.136 127 30 38 ];
+        %tmp.136 = getv %tmp.135 :calories;
+        symbol [ currentCals ? 127 8 19 ];
+        putv self :currentCals %tmp.136;
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 128 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_31_130_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_31_130_4_stop" ]
-        %stepsString.4 = local;
-        symbol [ stepsString %stepsString.4 128 12 23 ];
-        %tmp.146 = self;
-        symbol [ formatNumberK %tmp.147 128 26 39 ];
-        %tmp.147 = getv function %tmp.146 :formatNumberK;
-        symbol [ currentSteps %tmp.149 128 40 52 ];
-        %tmp.149 = getv ? :currentSteps;
-        %tmp.150 = invoke %tmp.146 %tmp.147(%tmp.149);
-        lputv %stepsString.4 %tmp.150;
-        symbol [ stepsString %stepsString.4 128 12 23 ];
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_34_130_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_34_130_4_stop" ]
+        %calsString.3 = local;
+        symbol [ calsString %calsString.3 128 12 22 ];
+        %tmp.137 = self;
+        symbol [ formatNumberK %tmp.138 128 25 38 ];
+        %tmp.138 = getv function %tmp.137 :formatNumberK;
+        symbol [ currentCals %tmp.140 128 39 50 ];
+        %tmp.140 = getv ? :currentCals;
+        %tmp.141 = invoke %tmp.137 %tmp.138(%tmp.140);
+        lputv %calsString.3 %tmp.141;
+        symbol [ calsString %calsString.3 128 12 22 ];
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 129 8 ]
-        %tmp.151 = lgetv %dc;
-        symbol [ dc %tmp.151 129 8 10 ];
-        symbol [ drawText %tmp.152 129 11 19 ];
-        %tmp.152 = getv function %tmp.151 :drawText;
-        %tmp.153 = 323;
-        %tmp.154 = 360;
-        symbol [ smallFont40 %tmp.156 129 30 41 ];
-        %tmp.156 = getv ? :smallFont40;
-        %tmp.157 = lgetv %stepsString.4;
-        symbol [ stepsString %tmp.157 129 43 54 ];
-        symbol [ Graphics %tmp.158 129 56 64 ];
-        %tmp.158 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.159 129 65 84 ];
-        %tmp.159 = getv %tmp.158 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.151 %tmp.152(%tmp.153, %tmp.154, %tmp.156, %tmp.157, %tmp.159);
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_31_130_4_stop:
+        %tmp.142 = lgetv %dc;
+        symbol [ dc %tmp.142 129 8 10 ];
+        symbol [ drawText %tmp.143 129 11 19 ];
+        %tmp.143 = getv function %tmp.142 :drawText;
+        %tmp.144 = 123;
+        %tmp.145 = 345;
+        symbol [ smallFont40 %tmp.147 129 30 41 ];
+        %tmp.147 = getv ? :smallFont40;
+        %tmp.148 = lgetv %calsString.3;
+        symbol [ calsString %tmp.148 129 43 53 ];
+        symbol [ Graphics %tmp.149 129 55 63 ];
+        %tmp.149 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.150 129 64 83 ];
+        %tmp.150 = getv %tmp.149 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.142 %tmp.143(%tmp.144, %tmp.145, %tmp.147, %tmp.148, %tmp.150);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_34_130_4_stop:
         goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_4_132_4_if_end;
 C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_4_132_4_if_else_false:
 C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_130_11_132_4_start:
 [ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 131 8 ]
-        symbol [ System %tmp.160 131 8 14 ];
-        %tmp.160 = getm $.Toybox.System;
-        symbol [ println %tmp.161 131 15 22 ];
-        %tmp.161 = getv function %tmp.160 :println;
-        %tmp.162 = "Steps is Null!";
-        invoke %tmp.160 %tmp.161(%tmp.162);
+        symbol [ System %tmp.151 131 8 14 ];
+        %tmp.151 = getm $.Toybox.System;
+        symbol [ println %tmp.152 131 15 22 ];
+        %tmp.152 = getv function %tmp.151 :println;
+        %tmp.153 = "Steps is Null!";
+        invoke %tmp.151 %tmp.152(%tmp.153);
 C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_130_11_132_4_stop:
 C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_126_4_132_4_if_end:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_81_36_134_0_stop:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 134 8 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_8_140_4_if_stmt:
+        symbol [ currentInfo %tmp.155 134 12 23 ];
+        %tmp.155 = getv ? :currentInfo;
+        symbol [ currentHeartRate %tmp.156 134 24 40 ];
+        %tmp.156 = getv %tmp.155 :currentHeartRate;
+        %tmp.157 = null;
+        %tmp.158 = ne %tmp.156 %tmp.157;
+        bf %tmp.158 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_8_140_4_if_else_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_8_140_4_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_50_138_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 135 8 ]
+        symbol [ currentInfo %tmp.160 135 20 31 ];
+        %tmp.160 = getv ? :currentInfo;
+        symbol [ currentHeartRate %tmp.161 135 32 48 ];
+        %tmp.161 = getv %tmp.160 :currentHeartRate;
+        symbol [ currentHR ? 135 8 17 ];
+        putv self :currentHR %tmp.161;
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 136 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_50_138_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_50_138_4_stop" ]
+        %hrString.4 = local;
+        symbol [ hrString %hrString.4 136 12 20 ];
+        symbol [ currentHR %tmp.163 136 23 32 ];
+        %tmp.163 = getv ? :currentHR;
+        symbol [ toString %tmp.164 136 33 41 ];
+        %tmp.164 = getv function %tmp.163 :toString;
+        %tmp.165 = invoke %tmp.163 %tmp.164();
+        lputv %hrString.4 %tmp.165;
+        symbol [ hrString %hrString.4 136 12 20 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 137 8 ]
+        %tmp.166 = lgetv %dc;
+        symbol [ dc %tmp.166 137 8 10 ];
+        symbol [ drawText %tmp.167 137 11 19 ];
+        %tmp.167 = getv function %tmp.166 :drawText;
+        %tmp.168 = 233;
+        %tmp.169 = 345;
+        symbol [ smallFont40 %tmp.171 137 30 41 ];
+        %tmp.171 = getv ? :smallFont40;
+        %tmp.172 = lgetv %hrString.4;
+        symbol [ hrString %tmp.172 137 43 51 ];
+        symbol [ Graphics %tmp.173 137 53 61 ];
+        %tmp.173 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.174 137 62 81 ];
+        %tmp.174 = getv %tmp.173 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.166 %tmp.167(%tmp.168, %tmp.169, %tmp.171, %tmp.172, %tmp.174);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_50_138_4_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_8_140_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_8_140_4_if_else_false:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_138_11_140_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 139 8 ]
+        symbol [ System %tmp.175 139 8 14 ];
+        %tmp.175 = getm $.Toybox.System;
+        symbol [ println %tmp.176 139 15 22 ];
+        %tmp.176 = getv function %tmp.175 :println;
+        %tmp.177 = "Heart rate is Null!";
+        invoke %tmp.175 %tmp.176(%tmp.177);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_138_11_140_4_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_134_8_140_4_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 142 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_4_148_4_if_stmt:
+        symbol [ actInfo %tmp.179 142 8 15 ];
+        %tmp.179 = getv ? :actInfo;
+        symbol [ steps %tmp.180 142 16 21 ];
+        %tmp.180 = getv %tmp.179 :steps;
+        %tmp.181 = null;
+        %tmp.182 = ne %tmp.180 %tmp.181;
+        bf %tmp.182 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_4_148_4_if_else_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_4_148_4_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_31_146_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 143 8 ]
+        symbol [ actInfo %tmp.184 143 23 30 ];
+        %tmp.184 = getv ? :actInfo;
+        symbol [ steps %tmp.185 143 31 36 ];
+        %tmp.185 = getv %tmp.184 :steps;
+        symbol [ currentSteps ? 143 8 20 ];
+        putv self :currentSteps %tmp.185;
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 144 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_31_146_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_31_146_4_stop" ]
+        %stepsString.5 = local;
+        symbol [ stepsString %stepsString.5 144 12 23 ];
+        %tmp.186 = self;
+        symbol [ formatNumberK %tmp.187 144 26 39 ];
+        %tmp.187 = getv function %tmp.186 :formatNumberK;
+        symbol [ currentSteps %tmp.189 144 40 52 ];
+        %tmp.189 = getv ? :currentSteps;
+        %tmp.190 = invoke %tmp.186 %tmp.187(%tmp.189);
+        lputv %stepsString.5 %tmp.190;
+        symbol [ stepsString %stepsString.5 144 12 23 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 145 8 ]
+        %tmp.191 = lgetv %dc;
+        symbol [ dc %tmp.191 145 8 10 ];
+        symbol [ drawText %tmp.192 145 11 19 ];
+        %tmp.192 = getv function %tmp.191 :drawText;
+        %tmp.193 = 330;
+        %tmp.194 = 345;
+        symbol [ smallFont40 %tmp.196 145 30 41 ];
+        %tmp.196 = getv ? :smallFont40;
+        %tmp.197 = lgetv %stepsString.5;
+        symbol [ stepsString %tmp.197 145 43 54 ];
+        symbol [ Graphics %tmp.198 145 56 64 ];
+        %tmp.198 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.199 145 65 84 ];
+        %tmp.199 = getv %tmp.198 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.191 %tmp.192(%tmp.193, %tmp.194, %tmp.196, %tmp.197, %tmp.199);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_31_146_4_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_4_148_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_4_148_4_if_else_false:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_146_11_148_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 147 8 ]
+        symbol [ System %tmp.200 147 8 14 ];
+        %tmp.200 = getm $.Toybox.System;
+        symbol [ println %tmp.201 147 15 22 ];
+        %tmp.201 = getv function %tmp.200 :println;
+        %tmp.202 = "Steps is Null!";
+        invoke %tmp.200 %tmp.201(%tmp.202);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_146_11_148_4_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_142_4_148_4_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 151 4 ]
+        try @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_beginTry @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_endTry @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_catch @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_finally;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_beginTry:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_8_156_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 152 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_8_156_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_8_156_4_stop" ]
+        %bb.6 = local;
+        symbol [ bb %bb.6 152 12 14 ];
+        %tmp.203 = self;
+        symbol [ getLatestBodyBattery %tmp.204 152 17 37 ];
+        %tmp.204 = getv function %tmp.203 :getLatestBodyBattery;
+        %tmp.205 = invoke %tmp.203 %tmp.204();
+        lputv %bb.6 %tmp.205;
+        symbol [ bb %bb.6 152 12 14 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 153 8 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_153_8_155_8_if_stmt:
+        %tmp.206 = lgetv %bb.6;
+        symbol [ bb %tmp.206 153 12 14 ];
+        %tmp.207 = null;
+        %tmp.208 = ne %tmp.206 %tmp.207;
+        bf %tmp.208 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_153_8_155_8_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_153_8_155_8_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_153_24_155_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 154 12 ]
+        %tmp.209 = lgetv %bb.6;
+        symbol [ bb %tmp.209 154 30 32 ];
+        %tmp.210 = as %tmp.209 { (!Null) };
+        symbol [ toString %tmp.211 154 33 41 ];
+        %tmp.211 = getv function %tmp.210 :toString;
+        %tmp.212 = invoke %tmp.210 %tmp.211();
+        symbol [ lastBodyBattStr ? 154 12 27 ];
+        putv self :lastBodyBattStr %tmp.212;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_153_24_155_8_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_153_8_155_8_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_153_8_155_8_if_end:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_8_156_4_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_endTry:
+        jsr @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_finally;
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_catch:
+        %tmp.213 = exception;
+        push %tmp.213;
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 156 6 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_catch" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_156_6_159_4_end" ]
+        %ex.7 = local;
+        symbol [ ex %ex.7 156 13 15 ];
+        %tmp.214 = dup %tmp.213;
+        lputv %ex.7 %tmp.214;
+        symbol [ ex %ex.7 156 13 15 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_156_17_159_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 157 8 ]
+        symbol [ System %tmp.215 157 8 14 ];
+        %tmp.215 = getm $.Toybox.System;
+        symbol [ println %tmp.216 157 15 22 ];
+        %tmp.216 = getv function %tmp.215 :println;
+        %tmp.217 = "BodyBattery err: ";
+        %tmp.218 = lgetv %ex.7;
+        symbol [ ex %tmp.218 157 45 47 ];
+        %tmp.219 = add %tmp.217 %tmp.218;
+        invoke %tmp.215 %tmp.216(%tmp.219);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_156_17_159_4_stop:
+        jsr @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_finally;
+        pop;
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_156_6_159_4_end:
+        try @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_catch @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_156_6_159_4_end @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_156_6_159_4_end @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_finally;
+        jsr @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_finally;
+        throw %tmp.213;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_finally:
+        jsrret;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_151_4_159_4_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 161 4 ]
+        %tmp.220 = lgetv %dc;
+        symbol [ dc %tmp.220 161 4 6 ];
+        symbol [ setColor %tmp.221 161 7 15 ];
+        %tmp.221 = getv function %tmp.220 :setColor;
+        symbol [ Graphics %tmp.222 161 16 24 ];
+        %tmp.222 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.223 161 25 36 ];
+        %tmp.223 = getv %tmp.222 :COLOR_WHITE;
+        symbol [ Graphics %tmp.224 161 38 46 ];
+        %tmp.224 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.225 161 47 64 ];
+        %tmp.225 = getv %tmp.224 :COLOR_TRANSPARENT;
+        invoke %tmp.220 %tmp.221(%tmp.223, %tmp.225);
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 162 4 ]
+        %tmp.226 = lgetv %dc;
+        symbol [ dc %tmp.226 162 4 6 ];
+        symbol [ drawText %tmp.227 162 7 15 ];
+        %tmp.227 = getv function %tmp.226 :drawText;
+        %tmp.228 = 290;
+        %tmp.229 = 50;
+        symbol [ smallFont %tmp.231 162 25 34 ];
+        %tmp.231 = getv ? :smallFont;
+        symbol [ lastBodyBattStr %tmp.233 162 36 51 ];
+        %tmp.233 = getv ? :lastBodyBattStr;
+        symbol [ Graphics %tmp.234 162 53 61 ];
+        %tmp.234 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.235 162 62 79 ];
+        %tmp.235 = getv %tmp.234 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.226 %tmp.227(%tmp.228, %tmp.229, %tmp.231, %tmp.233, %tmp.235);
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_87_36_164_0_stop:
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 140; @symbol_functiondef = [drawTime,140,9,17]; @symbol_param<0> = [dc,140,18,20]; @symbol_param<0>_type<0> = [Dc,140,24,26]; @symbol_param<1> = [timeString,140,28,38]; @symbol_param<1>_type<0> = [String,140,42,48]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 170; @symbol_functiondef = [drawTime,170,9,17]; @symbol_param<0> = [dc,170,18,20]; @symbol_param<0>_type<0> = [Dc,170,24,26]; @symbol_param<1> = [timeString,170,28,38]; @symbol_param<1>_type<0> = [String,170,42,48]; ]
     function drawTime(dc as Dc, timeString as String) as Void {
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 141 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 171 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %spacing.1 = local;
-        symbol [ spacing %spacing.1 141 8 15 ];
+        symbol [ spacing %spacing.1 171 8 15 ];
         %tmp.1 = 2;
         lputv %spacing.1 %tmp.1;
-        symbol [ spacing %spacing.1 141 8 15 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 142 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ spacing %spacing.1 171 8 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 172 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %totalWidth.2 = local;
-        symbol [ totalWidth %totalWidth.2 142 8 18 ];
+        symbol [ totalWidth %totalWidth.2 172 8 18 ];
         %tmp.2 = 0;
         lputv %totalWidth.2 %tmp.2;
-        symbol [ totalWidth %totalWidth.2 142 8 18 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 144 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ totalWidth %totalWidth.2 172 8 18 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 174 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %nowInfo.3 = local;
-        symbol [ nowInfo %nowInfo.3 144 8 15 ];
-        symbol [ Gregorian %tmp.3 144 18 27 ];
+        symbol [ nowInfo %nowInfo.3 174 8 15 ];
+        symbol [ Gregorian %tmp.3 174 18 27 ];
         %tmp.3 = getm $.Toybox.Time.Gregorian;
-        symbol [ info %tmp.4 144 28 32 ];
+        symbol [ info %tmp.4 174 28 32 ];
         %tmp.4 = getv function %tmp.3 :info;
-        symbol [ Time %tmp.5 144 33 37 ];
+        symbol [ Time %tmp.5 174 33 37 ];
         %tmp.5 = getm $.Toybox.Time;
-        symbol [ now %tmp.6 144 38 41 ];
+        symbol [ now %tmp.6 174 38 41 ];
         %tmp.6 = getv function %tmp.5 :now;
         %tmp.7 = invoke %tmp.5 %tmp.6();
-        symbol [ Time %tmp.8 144 45 49 ];
+        symbol [ Time %tmp.8 174 45 49 ];
         %tmp.8 = getm $.Toybox.Time;
-        symbol [ FORMAT_MEDIUM %tmp.9 144 50 63 ];
+        symbol [ FORMAT_MEDIUM %tmp.9 174 50 63 ];
         %tmp.9 = getv %tmp.8 :FORMAT_MEDIUM;
         %tmp.10 = invoke %tmp.3 %tmp.4(%tmp.7, %tmp.9);
         lputv %nowInfo.3 %tmp.10;
-        symbol [ nowInfo %nowInfo.3 144 8 15 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 145 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ nowInfo %nowInfo.3 174 8 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 175 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %hour.4 = local;
-        symbol [ hour %hour.4 145 8 12 ];
+        symbol [ hour %hour.4 175 8 12 ];
         %tmp.11 = lgetv %nowInfo.3;
-        symbol [ nowInfo %tmp.11 145 15 22 ];
-        symbol [ hour %tmp.12 145 23 27 ];
+        symbol [ nowInfo %tmp.11 175 15 22 ];
+        symbol [ hour %tmp.12 175 23 27 ];
         %tmp.12 = getv %tmp.11 :hour;
         lputv %hour.4 %tmp.12;
-        symbol [ hour %hour.4 145 8 12 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 146 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ hour %hour.4 175 8 12 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 176 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %minute.5 = local;
-        symbol [ minute %minute.5 146 8 14 ];
+        symbol [ minute %minute.5 176 8 14 ];
         %tmp.13 = lgetv %nowInfo.3;
-        symbol [ nowInfo %tmp.13 146 17 24 ];
-        symbol [ min %tmp.14 146 25 28 ];
+        symbol [ nowInfo %tmp.13 176 17 24 ];
+        symbol [ min %tmp.14 176 25 28 ];
         %tmp.14 = getv %tmp.13 :min;
         lputv %minute.5 %tmp.14;
-        symbol [ minute %minute.5 146 8 14 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 149 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ minute %minute.5 176 8 14 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 179 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %digitOne.6 = local;
-        symbol [ digitOne %digitOne.6 149 8 16 ];
+        symbol [ digitOne %digitOne.6 179 8 16 ];
         %tmp.15 = lgetv %hour.4;
-        symbol [ hour %tmp.15 149 19 23 ];
+        symbol [ hour %tmp.15 179 19 23 ];
         %tmp.16 = 10;
         %tmp.17 = div %tmp.15 %tmp.16;
         lputv %digitOne.6 %tmp.17;
-        symbol [ digitOne %digitOne.6 149 8 16 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 150 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ digitOne %digitOne.6 179 8 16 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 180 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %digitTwo.7 = local;
-        symbol [ digitTwo %digitTwo.7 150 8 16 ];
+        symbol [ digitTwo %digitTwo.7 180 8 16 ];
         %tmp.18 = lgetv %hour.4;
-        symbol [ hour %tmp.18 150 19 23 ];
+        symbol [ hour %tmp.18 180 19 23 ];
         %tmp.19 = 10;
         %tmp.20 = mod %tmp.18 %tmp.19;
         lputv %digitTwo.7 %tmp.20;
-        symbol [ digitTwo %digitTwo.7 150 8 16 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 153 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ digitTwo %digitTwo.7 180 8 16 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 183 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %digitThree.8 = local;
-        symbol [ digitThree %digitThree.8 153 8 18 ];
+        symbol [ digitThree %digitThree.8 183 8 18 ];
         %tmp.21 = lgetv %minute.5;
-        symbol [ minute %tmp.21 153 21 27 ];
+        symbol [ minute %tmp.21 183 21 27 ];
         %tmp.22 = 10;
         %tmp.23 = div %tmp.21 %tmp.22;
         lputv %digitThree.8 %tmp.23;
-        symbol [ digitThree %digitThree.8 153 8 18 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 154 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ digitThree %digitThree.8 183 8 18 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 184 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %digitFour.9 = local;
-        symbol [ digitFour %digitFour.9 154 8 17 ];
+        symbol [ digitFour %digitFour.9 184 8 17 ];
         %tmp.24 = lgetv %minute.5;
-        symbol [ minute %tmp.24 154 20 26 ];
+        symbol [ minute %tmp.24 184 20 26 ];
         %tmp.25 = 10;
         %tmp.26 = mod %tmp.24 %tmp.25;
         lputv %digitFour.9 %tmp.26;
-        symbol [ digitFour %digitFour.9 154 8 17 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 158 4 ]
-        for @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_test @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_incr @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_init:
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_begin" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_end" ]
+        symbol [ digitFour %digitFour.9 184 8 17 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 188 4 ]
+        for @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_test @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_incr @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_init:
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_begin" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_end" ]
         %i.10 = local;
-        symbol [ i %i.10 158 13 14 ];
+        symbol [ i %i.10 188 13 14 ];
         %tmp.27 = 0;
         lputv %i.10 %tmp.27;
-        symbol [ i %i.10 158 13 14 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_test:
+        symbol [ i %i.10 188 13 14 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_test:
         %tmp.28 = lgetv %i.10;
-        symbol [ i %tmp.28 158 20 21 ];
+        symbol [ i %tmp.28 188 20 21 ];
         %tmp.29 = lgetv %timeString;
-        symbol [ timeString %tmp.29 158 24 34 ];
-        symbol [ length %tmp.30 158 35 41 ];
+        symbol [ timeString %tmp.29 188 24 34 ];
+        symbol [ length %tmp.30 188 35 41 ];
         %tmp.30 = getv function %tmp.29 :length;
         %tmp.31 = invoke %tmp.29 %tmp.30();
         %tmp.32 = lt %tmp.28 %tmp.31;
-        bf %tmp.32 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_begin:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_50_164_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 159 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_50_164_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_50_164_4_stop" ]
+        bf %tmp.32 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_begin:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_50_194_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 189 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_50_194_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_50_194_4_stop" ]
         %img.11 = local;
-        symbol [ img %img.11 159 12 15 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 161 8 ]
-        symbol [ digitImages %tmp.34 161 14 25 ];
+        symbol [ img %img.11 189 12 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 191 8 ]
+        symbol [ digitImages %tmp.34 191 14 25 ];
         %tmp.34 = getv ? :digitImages;
         %tmp.35 = 0;
         %tmp.36 = agetv %tmp.34 %tmp.35;
         lputv %img.11 %tmp.36;
-        symbol [ img %img.11 161 8 11 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 163 8 ]
+        symbol [ img %img.11 191 8 11 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 193 8 ]
         %tmp.37 = lgetv %totalWidth.2;
-        symbol [ totalWidth %tmp.37 163 8 18 ];
+        symbol [ totalWidth %tmp.37 193 8 18 ];
         %tmp.38 = lgetv %img.11;
-        symbol [ img %tmp.38 163 22 25 ];
-        symbol [ getWidth %tmp.39 163 26 34 ];
+        symbol [ img %tmp.38 193 22 25 ];
+        symbol [ getWidth %tmp.39 193 26 34 ];
         %tmp.39 = getv function %tmp.38 :getWidth;
         %tmp.40 = invoke %tmp.38 %tmp.39();
         %tmp.41 = lgetv %spacing.1;
-        symbol [ spacing %tmp.41 163 39 46 ];
+        symbol [ spacing %tmp.41 193 39 46 ];
         %tmp.42 = add %tmp.40 %tmp.41;
         %tmp.43 = add %tmp.37 %tmp.42;
         lputv %totalWidth.2 %tmp.43;
-        symbol [ totalWidth %totalWidth.2 163 8 18 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_50_164_4_stop:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_incr:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 158 ]
+        symbol [ totalWidth %totalWidth.2 193 8 18 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_50_194_4_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_incr:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 188 ]
         %tmp.46 = lgetv %i.10;
-        symbol [ i %tmp.46 158 45 46 ];
+        symbol [ i %tmp.46 188 45 46 ];
         %tmp.47 = add %tmp.46 1;
         lputv %i.10 %tmp.47;
-        symbol [ i %i.10 158 45 46 ];
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_test;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_158_4_164_4_for_end:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 166 4 ]
+        symbol [ i %i.10 188 45 46 ];
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_test;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_188_4_194_4_for_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 196 4 ]
         %tmp.48 = lgetv %totalWidth.2;
-        symbol [ totalWidth %tmp.48 166 4 14 ];
+        symbol [ totalWidth %tmp.48 196 4 14 ];
         %tmp.49 = lgetv %spacing.1;
-        symbol [ spacing %tmp.49 166 18 25 ];
+        symbol [ spacing %tmp.49 196 18 25 ];
         %tmp.50 = sub %tmp.48 %tmp.49;
         lputv %totalWidth.2 %tmp.50;
-        symbol [ totalWidth %totalWidth.2 166 4 14 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 169 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ totalWidth %totalWidth.2 196 4 14 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 199 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %x.12 = local;
-        symbol [ x %x.12 169 8 9 ];
+        symbol [ x %x.12 199 8 9 ];
         %tmp.51 = 454;
         %tmp.52 = lgetv %totalWidth.2;
-        symbol [ totalWidth %tmp.52 169 19 29 ];
+        symbol [ totalWidth %tmp.52 199 19 29 ];
         %tmp.53 = sub %tmp.51 %tmp.52;
         %tmp.54 = 2;
         %tmp.55 = div %tmp.53 %tmp.54;
         lputv %x.12 %tmp.55;
-        symbol [ x %x.12 169 8 9 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 170 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop" ]
+        symbol [ x %x.12 199 8 9 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 200 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop" ]
         %y.13 = local;
-        symbol [ y %y.13 170 8 9 ];
+        symbol [ y %y.13 200 8 9 ];
         %tmp.56 = 454;
         %tmp.57 = 118;
         %tmp.58 = sub %tmp.56 %tmp.57;
         %tmp.59 = 2;
         %tmp.60 = div %tmp.58 %tmp.59;
         lputv %y.13 %tmp.60;
-        symbol [ y %y.13 170 8 9 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 173 4 ]
-        for @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_test @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_incr @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_init:
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_begin" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_end" ]
+        symbol [ y %y.13 200 8 9 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 203 4 ]
+        for @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_test @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_incr @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_init:
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_begin" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_end" ]
         %i.14 = local;
-        symbol [ i %i.14 173 13 14 ];
+        symbol [ i %i.14 203 13 14 ];
         %tmp.61 = 0;
         lputv %i.14 %tmp.61;
-        symbol [ i %i.14 173 13 14 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_test:
+        symbol [ i %i.14 203 13 14 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_test:
         %tmp.62 = lgetv %i.14;
-        symbol [ i %tmp.62 173 20 21 ];
+        symbol [ i %tmp.62 203 20 21 ];
         %tmp.63 = lgetv %timeString;
-        symbol [ timeString %tmp.63 173 24 34 ];
-        symbol [ length %tmp.64 173 35 41 ];
+        symbol [ timeString %tmp.63 203 24 34 ];
+        symbol [ length %tmp.64 203 35 41 ];
         %tmp.64 = getv function %tmp.63 :length;
         %tmp.65 = invoke %tmp.63 %tmp.64();
         %tmp.66 = lt %tmp.62 %tmp.65;
-        bf %tmp.66 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_begin:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_50_203_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 175 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_50_203_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_50_203_4_stop" ]
+        bf %tmp.66 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_begin:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_50_233_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 205 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_50_233_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_50_233_4_stop" ]
         %img.15 = local;
-        symbol [ img %img.15 175 12 15 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 177 8 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_8_189_8_if_stmt:
+        symbol [ img %img.15 205 12 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 207 8 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_8_219_8_if_stmt:
         %tmp.67 = lgetv %i.14;
-        symbol [ i %tmp.67 177 12 13 ];
+        symbol [ i %tmp.67 207 12 13 ];
         %tmp.68 = 0;
         %tmp.69 = eq %tmp.67 %tmp.68;
-        bf %tmp.69 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_8_189_8_if_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_8_189_8_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_19_180_8_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 178 12 ]
-        symbol [ digitImages %tmp.71 178 18 29 ];
+        bf %tmp.69 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_8_219_8_if_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_8_219_8_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_19_210_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 208 12 ]
+        symbol [ digitImages %tmp.71 208 18 29 ];
         %tmp.71 = getv ? :digitImages;
         %tmp.72 = lgetv %digitOne.6;
-        symbol [ digitOne %tmp.72 178 30 38 ];
+        symbol [ digitOne %tmp.72 208 30 38 ];
         %tmp.73 = agetv %tmp.71 %tmp.72;
         lputv %img.15 %tmp.73;
-        symbol [ img %img.15 178 12 15 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_19_180_8_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_8_189_8_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_8_189_8_if_false:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 180 15 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_15_189_8_if_stmt:
+        symbol [ img %img.15 208 12 15 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_19_210_8_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_8_219_8_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_8_219_8_if_false:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 210 15 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_15_219_8_if_stmt:
         %tmp.74 = lgetv %i.14;
-        symbol [ i %tmp.74 180 19 20 ];
+        symbol [ i %tmp.74 210 19 20 ];
         %tmp.75 = 1;
         %tmp.76 = eq %tmp.74 %tmp.75;
-        bf %tmp.76 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_15_189_8_if_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_15_189_8_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_26_183_8_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 181 12 ]
-        symbol [ digitImages %tmp.78 181 18 29 ];
+        bf %tmp.76 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_15_219_8_if_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_15_219_8_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_26_213_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 211 12 ]
+        symbol [ digitImages %tmp.78 211 18 29 ];
         %tmp.78 = getv ? :digitImages;
         %tmp.79 = lgetv %digitTwo.7;
-        symbol [ digitTwo %tmp.79 181 30 38 ];
+        symbol [ digitTwo %tmp.79 211 30 38 ];
         %tmp.80 = agetv %tmp.78 %tmp.79;
         lputv %img.15 %tmp.80;
-        symbol [ img %img.15 181 12 15 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_26_183_8_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_15_189_8_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_15_189_8_if_false:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 183 15 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_15_189_8_if_stmt:
+        symbol [ img %img.15 211 12 15 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_26_213_8_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_15_219_8_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_15_219_8_if_false:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 213 15 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_15_219_8_if_stmt:
         %tmp.81 = lgetv %i.14;
-        symbol [ i %tmp.81 183 19 20 ];
+        symbol [ i %tmp.81 213 19 20 ];
         %tmp.82 = 2;
         %tmp.83 = eq %tmp.81 %tmp.82;
-        bf %tmp.83 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_15_189_8_if_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_15_189_8_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_26_185_8_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 184 12 ]
-        symbol [ digitImages %tmp.85 184 18 29 ];
+        bf %tmp.83 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_15_219_8_if_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_15_219_8_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_26_215_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 214 12 ]
+        symbol [ digitImages %tmp.85 214 18 29 ];
         %tmp.85 = getv ? :digitImages;
         %tmp.86 = 10;
         %tmp.87 = agetv %tmp.85 %tmp.86;
         lputv %img.15 %tmp.87;
-        symbol [ img %img.15 184 12 15 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_26_185_8_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_15_189_8_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_15_189_8_if_false:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 185 15 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_15_189_8_if_stmt:
+        symbol [ img %img.15 214 12 15 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_26_215_8_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_15_219_8_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_15_219_8_if_false:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 215 15 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_15_219_8_if_stmt:
         %tmp.88 = lgetv %i.14;
-        symbol [ i %tmp.88 185 19 20 ];
+        symbol [ i %tmp.88 215 19 20 ];
         %tmp.89 = 3;
         %tmp.90 = eq %tmp.88 %tmp.89;
-        bf %tmp.90 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_15_189_8_if_else_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_15_189_8_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_26_187_8_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 186 12 ]
-        symbol [ digitImages %tmp.92 186 18 29 ];
+        bf %tmp.90 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_15_219_8_if_else_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_15_219_8_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_26_217_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 216 12 ]
+        symbol [ digitImages %tmp.92 216 18 29 ];
         %tmp.92 = getv ? :digitImages;
         %tmp.93 = lgetv %digitThree.8;
-        symbol [ digitThree %tmp.93 186 30 40 ];
+        symbol [ digitThree %tmp.93 216 30 40 ];
         %tmp.94 = agetv %tmp.92 %tmp.93;
         lputv %img.15 %tmp.94;
-        symbol [ img %img.15 186 12 15 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_26_187_8_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_15_189_8_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_15_189_8_if_else_false:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_187_15_189_8_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 188 12 ]
-        symbol [ digitImages %tmp.96 188 18 29 ];
+        symbol [ img %img.15 216 12 15 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_26_217_8_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_15_219_8_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_15_219_8_if_else_false:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_217_15_219_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 218 12 ]
+        symbol [ digitImages %tmp.96 218 18 29 ];
         %tmp.96 = getv ? :digitImages;
         %tmp.97 = lgetv %digitFour.9;
-        symbol [ digitFour %tmp.97 188 30 39 ];
+        symbol [ digitFour %tmp.97 218 30 39 ];
         %tmp.98 = agetv %tmp.96 %tmp.97;
         lputv %img.15 %tmp.98;
-        symbol [ img %img.15 188 12 15 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_187_15_189_8_stop:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_185_15_189_8_if_end:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_183_15_189_8_if_end:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_180_15_189_8_if_end:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_177_8_189_8_if_end:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 201 8 ]
+        symbol [ img %img.15 218 12 15 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_217_15_219_8_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_215_15_219_8_if_end:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_213_15_219_8_if_end:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_210_15_219_8_if_end:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_207_8_219_8_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 231 8 ]
         %tmp.99 = lgetv %dc;
-        symbol [ dc %tmp.99 201 8 10 ];
-        symbol [ drawBitmap %tmp.100 201 11 21 ];
+        symbol [ dc %tmp.99 231 8 10 ];
+        symbol [ drawBitmap %tmp.100 231 11 21 ];
         %tmp.100 = getv function %tmp.99 :drawBitmap;
         %tmp.101 = lgetv %x.12;
-        symbol [ x %tmp.101 201 22 23 ];
+        symbol [ x %tmp.101 231 22 23 ];
         %tmp.102 = lgetv %y.13;
-        symbol [ y %tmp.102 201 25 26 ];
+        symbol [ y %tmp.102 231 25 26 ];
         %tmp.103 = lgetv %img.15;
-        symbol [ img %tmp.103 201 28 31 ];
+        symbol [ img %tmp.103 231 28 31 ];
         invoke %tmp.99 %tmp.100(%tmp.101, %tmp.102, %tmp.103);
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 202 8 ]
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 232 8 ]
         %tmp.104 = lgetv %x.12;
-        symbol [ x %tmp.104 202 8 9 ];
+        symbol [ x %tmp.104 232 8 9 ];
         %tmp.105 = lgetv %img.15;
-        symbol [ img %tmp.105 202 13 16 ];
-        symbol [ getWidth %tmp.106 202 17 25 ];
+        symbol [ img %tmp.105 232 13 16 ];
+        symbol [ getWidth %tmp.106 232 17 25 ];
         %tmp.106 = getv function %tmp.105 :getWidth;
         %tmp.107 = invoke %tmp.105 %tmp.106();
         %tmp.108 = lgetv %spacing.1;
-        symbol [ spacing %tmp.108 202 30 37 ];
+        symbol [ spacing %tmp.108 232 30 37 ];
         %tmp.109 = add %tmp.107 %tmp.108;
         %tmp.110 = add %tmp.104 %tmp.109;
         lputv %x.12 %tmp.110;
-        symbol [ x %x.12 202 8 9 ];
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_50_203_4_stop:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_incr:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 173 ]
+        symbol [ x %x.12 232 8 9 ];
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_50_233_4_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_incr:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 203 ]
         %tmp.113 = lgetv %i.14;
-        symbol [ i %tmp.113 173 45 46 ];
+        symbol [ i %tmp.113 203 45 46 ];
         %tmp.114 = add %tmp.113 1;
         lputv %i.14 %tmp.114;
-        symbol [ i %i.14 173 45 46 ];
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_test;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_173_4_203_4_for_end:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_140_58_204_0_stop:
+        symbol [ i %i.14 203 45 46 ];
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_test;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_203_4_233_4_for_end:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_170_58_234_0_stop:
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 208; @symbol_functiondef = [formatNumberK,208,9,22]; @symbol_param<0> = [value,208,23,28]; @symbol_param<0>_type<0> = [Lang,208,32,36]; @symbol_param<0>_type<1> = [Number,208,37,43]; @symbol_return<0> = [Lang,208,48,52]; @symbol_return<1> = [String,208,53,59]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 238; @symbol_functiondef = [formatNumberK,238,9,22]; @symbol_param<0> = [value,238,23,28]; @symbol_param<0>_type<0> = [Lang,238,32,36]; @symbol_param<0>_type<1> = [Number,238,37,43]; @symbol_return<0> = [Lang,238,48,52]; @symbol_return<1> = [String,238,53,59]; ]
     function formatNumberK(value as Lang.Number) as Lang.String {
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_208_60_224_0_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 209 4 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_4_223_4_if_stmt:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_238_60_254_0_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 239 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_4_253_4_if_stmt:
         %tmp.1 = lgetv %value;
-        symbol [ value %tmp.1 209 8 13 ];
+        symbol [ value %tmp.1 239 8 13 ];
         %tmp.2 = 1000;
         %tmp.3 = gte %tmp.1 %tmp.2;
-        bf %tmp.3 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_4_223_4_if_else_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_4_223_4_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 211 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_stop" ]
+        bf %tmp.3 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_4_253_4_if_else_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_4_253_4_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 241 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_stop" ]
         %tenths.1 = local;
-        symbol [ tenths %tenths.1 211 12 18 ];
+        symbol [ tenths %tenths.1 241 12 18 ];
         %tmp.4 = lgetv %value;
-        symbol [ value %tmp.4 211 22 27 ];
+        symbol [ value %tmp.4 241 22 27 ];
         %tmp.5 = 100;
         %tmp.6 = div %tmp.4 %tmp.5;
         %tmp.7 = as %tmp.6 Number;
-        symbol [ Number %tmp.7 211 38 44 ];
+        symbol [ Number %tmp.7 241 38 44 ];
         lputv %tenths.1 %tmp.7;
-        symbol [ tenths %tenths.1 211 12 18 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 212 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_stop" ]
+        symbol [ tenths %tenths.1 241 12 18 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 242 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_stop" ]
         %mainPart.2 = local;
-        symbol [ mainPart %mainPart.2 212 12 20 ];
+        symbol [ mainPart %mainPart.2 242 12 20 ];
         %tmp.8 = lgetv %tenths.1;
-        symbol [ tenths %tmp.8 212 23 29 ];
+        symbol [ tenths %tmp.8 242 23 29 ];
         %tmp.9 = 10;
         %tmp.10 = div %tmp.8 %tmp.9;
         lputv %mainPart.2 %tmp.10;
-        symbol [ mainPart %mainPart.2 212 12 20 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 213 8 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_stop" ]
+        symbol [ mainPart %mainPart.2 242 12 20 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 243 8 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_stop" ]
         %decimalPart.3 = local;
-        symbol [ decimalPart %decimalPart.3 213 12 23 ];
+        symbol [ decimalPart %decimalPart.3 243 12 23 ];
         %tmp.11 = lgetv %tenths.1;
-        symbol [ tenths %tmp.11 213 26 32 ];
+        symbol [ tenths %tmp.11 243 26 32 ];
         %tmp.12 = 10;
         %tmp.13 = mod %tmp.11 %tmp.12;
         lputv %decimalPart.3 %tmp.13;
-        symbol [ decimalPart %decimalPart.3 213 12 23 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 216 8 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_8_220_8_if_stmt:
+        symbol [ decimalPart %decimalPart.3 243 12 23 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 246 8 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_8_250_8_if_stmt:
         %tmp.14 = lgetv %decimalPart.3;
-        symbol [ decimalPart %tmp.14 216 12 23 ];
+        symbol [ decimalPart %tmp.14 246 12 23 ];
         %tmp.15 = 0;
         %tmp.16 = eq %tmp.14 %tmp.15;
-        bf %tmp.16 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_8_220_8_if_else_false;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_8_220_8_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_30_218_8_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 217 12 ]
+        bf %tmp.16 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_8_250_8_if_else_false;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_8_250_8_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_30_248_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 247 12 ]
         %tmp.17 = lgetv %mainPart.2;
-        symbol [ mainPart %tmp.17 217 19 27 ];
-        symbol [ toString %tmp.18 217 28 36 ];
+        symbol [ mainPart %tmp.17 247 19 27 ];
+        symbol [ toString %tmp.18 247 28 36 ];
         %tmp.18 = getv function %tmp.17 :toString;
         %tmp.19 = invoke %tmp.17 %tmp.18();
         %tmp.20 = "k";
         %tmp.21 = add %tmp.19 %tmp.20;
         ret %tmp.21;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_30_218_8_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_8_220_8_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_8_220_8_if_else_false:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_218_15_220_8_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 219 12 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_30_248_8_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_8_250_8_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_8_250_8_if_else_false:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_248_15_250_8_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 249 12 ]
         %tmp.22 = lgetv %mainPart.2;
-        symbol [ mainPart %tmp.22 219 19 27 ];
-        symbol [ toString %tmp.23 219 28 36 ];
+        symbol [ mainPart %tmp.22 249 19 27 ];
+        symbol [ toString %tmp.23 249 28 36 ];
         %tmp.23 = getv function %tmp.22 :toString;
         %tmp.24 = invoke %tmp.22 %tmp.23();
         %tmp.25 = ".";
         %tmp.26 = add %tmp.24 %tmp.25;
         %tmp.27 = lgetv %decimalPart.3;
-        symbol [ decimalPart %tmp.27 219 47 58 ];
-        symbol [ toString %tmp.28 219 59 67 ];
+        symbol [ decimalPart %tmp.27 249 47 58 ];
+        symbol [ toString %tmp.28 249 59 67 ];
         %tmp.28 = getv function %tmp.27 :toString;
         %tmp.29 = invoke %tmp.27 %tmp.28();
         %tmp.30 = add %tmp.26 %tmp.29;
         %tmp.31 = "k";
         %tmp.32 = add %tmp.30 %tmp.31;
         ret %tmp.32;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_218_15_220_8_stop:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_216_8_220_8_if_end:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_23_221_4_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_4_223_4_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_4_223_4_if_else_false:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_221_11_223_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 222 8 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_248_15_250_8_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_246_8_250_8_if_end:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_23_251_4_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_4_253_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_4_253_4_if_else_false:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_251_11_253_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 252 8 ]
         %tmp.33 = lgetv %value;
-        symbol [ value %tmp.33 222 15 20 ];
-        symbol [ toString %tmp.34 222 21 29 ];
+        symbol [ value %tmp.33 252 15 20 ];
+        symbol [ toString %tmp.34 252 21 29 ];
         %tmp.34 = getv function %tmp.33 :toString;
         %tmp.35 = invoke %tmp.33 %tmp.34();
         ret %tmp.35;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_221_11_223_4_stop:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_209_4_223_4_if_end:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_208_60_224_0_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_251_11_253_4_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_239_4_253_4_if_end:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_238_60_254_0_stop:
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 227; @symbol_functiondef = [formatTempF,227,9,20]; @symbol_param<0> = [celsius,227,21,28]; @symbol_param<0>_type<0> = [Lang,227,32,36]; @symbol_param<0>_type<1> = [Numeric,227,37,44]; @symbol_return<0> = [Lang,227,49,53]; @symbol_return<1> = [String,227,54,60]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 257; @symbol_functiondef = [formatTempF,257,9,20]; @symbol_param<0> = [celsius,257,21,28]; @symbol_param<0>_type<0> = [Lang,257,32,36]; @symbol_param<0>_type<1> = [Numeric,257,37,44]; @symbol_return<0> = [Lang,257,49,53]; @symbol_return<1> = [String,257,54,60]; ]
     function formatTempF(celsius as Lang.Numeric) as Lang.String {
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_227_61_238_0_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 228 4 ]
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_4_230_4_if_stmt:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_257_61_268_0_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 258 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_258_4_260_4_if_stmt:
         %tmp.1 = lgetv %celsius;
-        symbol [ celsius %tmp.1 228 8 15 ];
+        symbol [ celsius %tmp.1 258 8 15 ];
         %tmp.2 = null;
         %tmp.3 = eq %tmp.1 %tmp.2;
-        bf %tmp.3 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_4_230_4_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_4_230_4_if_true:
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_25_230_4_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 229 8 ]
+        bf %tmp.3 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_258_4_260_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_258_4_260_4_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_258_25_260_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 259 8 ]
         %tmp.4 = "--F";
         ret %tmp.4;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_25_230_4_stop:
-        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_4_230_4_if_end;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_4_230_4_if_end:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 233 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_227_61_238_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_227_61_238_0_stop" ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_258_25_260_4_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_258_4_260_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_258_4_260_4_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 263 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_257_61_268_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_257_61_268_0_stop" ]
         %fahrenheit.1 = local;
-        symbol [ fahrenheit %fahrenheit.1 233 8 18 ];
+        symbol [ fahrenheit %fahrenheit.1 263 8 18 ];
         %tmp.5 = lgetv %celsius;
-        symbol [ celsius %tmp.5 233 22 29 ];
+        symbol [ celsius %tmp.5 263 22 29 ];
         %tmp.6 = 9;
         %tmp.7 = mul %tmp.5 %tmp.6;
         %tmp.8 = 5;
@@ -1232,102 +1426,204 @@ C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_228_4_230_4_if
         %tmp.10 = 32;
         %tmp.11 = add %tmp.9 %tmp.10;
         lputv %fahrenheit.1 %tmp.11;
-        symbol [ fahrenheit %fahrenheit.1 233 8 18 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 234 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_227_61_238_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_227_61_238_0_stop" ]
+        symbol [ fahrenheit %fahrenheit.1 263 8 18 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 264 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_257_61_268_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_257_61_268_0_stop" ]
         %rounded.2 = local;
-        symbol [ rounded %rounded.2 234 8 15 ];
+        symbol [ rounded %rounded.2 264 8 15 ];
         %tmp.12 = lgetv %fahrenheit.1;
-        symbol [ fahrenheit %tmp.12 234 19 29 ];
+        symbol [ fahrenheit %tmp.12 264 19 29 ];
         %tmp.13 = 0.5;
         %tmp.14 = add %tmp.12 %tmp.13;
-        symbol [ toNumber %tmp.15 234 37 45 ];
+        symbol [ toNumber %tmp.15 264 37 45 ];
         %tmp.15 = getv function %tmp.14 :toNumber;
         %tmp.16 = invoke %tmp.14 %tmp.15();
         lputv %rounded.2 %tmp.16;
-        symbol [ rounded %rounded.2 234 8 15 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 237 4 ]
+        symbol [ rounded %rounded.2 264 8 15 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 267 4 ]
         %tmp.17 = lgetv %rounded.2;
-        symbol [ rounded %tmp.17 237 11 18 ];
-        symbol [ toString %tmp.18 237 19 27 ];
+        symbol [ rounded %tmp.17 267 11 18 ];
+        symbol [ toString %tmp.18 267 19 27 ];
         %tmp.18 = getv function %tmp.17 :toString;
         %tmp.19 = invoke %tmp.17 %tmp.18();
         %tmp.20 = "°F";
         %tmp.21 = add %tmp.19 %tmp.20;
         ret %tmp.21;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_227_61_238_0_stop:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_257_61_268_0_stop:
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 240; @symbol_functiondef = [getShortDate,240,9,21]; @symbol_return<0> = [Lang,240,27,31]; @symbol_return<1> = [String,240,32,38]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 270; @symbol_functiondef = [getShortDate,270,9,21]; @symbol_return<0> = [Lang,270,27,31]; @symbol_return<1> = [String,270,32,38]; ]
     function getShortDate() as Lang.String {
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_start:
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 241 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_stop" ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_270_39_276_0_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 271 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_270_39_276_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_270_39_276_0_stop" ]
         %today.1 = local;
-        symbol [ today %today.1 241 8 13 ];
-        symbol [ Gregorian %tmp.1 241 16 25 ];
+        symbol [ today %today.1 271 8 13 ];
+        symbol [ Gregorian %tmp.1 271 16 25 ];
         %tmp.1 = getm $.Toybox.Time.Gregorian;
-        symbol [ info %tmp.2 241 26 30 ];
+        symbol [ info %tmp.2 271 26 30 ];
         %tmp.2 = getv function %tmp.1 :info;
-        symbol [ Time %tmp.3 241 31 35 ];
+        symbol [ Time %tmp.3 271 31 35 ];
         %tmp.3 = getm $.Toybox.Time;
-        symbol [ now %tmp.4 241 36 39 ];
+        symbol [ now %tmp.4 271 36 39 ];
         %tmp.4 = getv function %tmp.3 :now;
         %tmp.5 = invoke %tmp.3 %tmp.4();
-        symbol [ Time %tmp.6 241 43 47 ];
+        symbol [ Time %tmp.6 271 43 47 ];
         %tmp.6 = getm $.Toybox.Time;
-        symbol [ FORMAT_MEDIUM %tmp.7 241 48 61 ];
+        symbol [ FORMAT_MEDIUM %tmp.7 271 48 61 ];
         %tmp.7 = getv %tmp.6 :FORMAT_MEDIUM;
         %tmp.8 = invoke %tmp.1 %tmp.2(%tmp.5, %tmp.7);
         lputv %today.1 %tmp.8;
-        symbol [ today %today.1 241 8 13 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 244 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_stop" ]
-        %dayName.2 = local;
-        symbol [ dayName %dayName.2 244 8 15 ];
+        symbol [ today %today.1 271 8 13 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 273 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_270_39_276_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_270_39_276_0_stop" ]
+        %monthName.2 = local;
+        symbol [ monthName %monthName.2 273 8 17 ];
         %tmp.9 = lgetv %today.1;
-        symbol [ today %tmp.9 244 18 23 ];
-        symbol [ day_of_week %tmp.10 244 24 35 ];
-        %tmp.10 = getv %tmp.9 :day_of_week;
-        lputv %dayName.2 %tmp.10;
-        symbol [ dayName %dayName.2 244 8 15 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 245 4 ]
-        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_stop" ]
-        %monthName.3 = local;
-        symbol [ monthName %monthName.3 245 8 17 ];
-        %tmp.11 = lgetv %today.1;
-        symbol [ today %tmp.11 245 20 25 ];
-        symbol [ month %tmp.12 245 26 31 ];
-        %tmp.12 = getv %tmp.11 :month;
-        lputv %monthName.3 %tmp.12;
-        symbol [ monthName %monthName.3 245 8 17 ];
-[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 247 4 ]
-        %tmp.13 = lgetv %dayName.2;
-        symbol [ dayName %tmp.13 247 11 18 ];
-        %tmp.14 = ", ";
-        %tmp.15 = add %tmp.13 %tmp.14;
-        %tmp.16 = lgetv %monthName.3;
-        symbol [ monthName %tmp.16 247 28 37 ];
-        %tmp.17 = add %tmp.15 %tmp.16;
-        %tmp.18 = " ";
-        %tmp.19 = add %tmp.17 %tmp.18;
-        %tmp.20 = lgetv %today.1;
-        symbol [ today %tmp.20 247 46 51 ];
-        symbol [ day %tmp.21 247 52 55 ];
-        %tmp.21 = getv %tmp.20 :day;
-        symbol [ toString %tmp.22 247 56 64 ];
-        %tmp.22 = getv function %tmp.21 :toString;
-        %tmp.23 = invoke %tmp.21 %tmp.22();
-        %tmp.24 = add %tmp.19 %tmp.23;
-        ret %tmp.24;
-C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_240_39_248_0_stop:
+        symbol [ today %tmp.9 273 20 25 ];
+        symbol [ month %tmp.10 273 26 31 ];
+        %tmp.10 = getv %tmp.9 :month;
+        lputv %monthName.2 %tmp.10;
+        symbol [ monthName %monthName.2 273 8 17 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 275 4 ]
+        %tmp.11 = lgetv %monthName.2;
+        symbol [ monthName %tmp.11 275 11 20 ];
+        %tmp.12 = " ";
+        %tmp.13 = add %tmp.11 %tmp.12;
+        %tmp.14 = lgetv %today.1;
+        symbol [ today %tmp.14 275 29 34 ];
+        symbol [ day %tmp.15 275 35 38 ];
+        %tmp.15 = getv %tmp.14 :day;
+        symbol [ toString %tmp.16 275 39 47 ];
+        %tmp.16 = getv function %tmp.15 :toString;
+        %tmp.17 = invoke %tmp.15 %tmp.16();
+        %tmp.18 = add %tmp.13 %tmp.17;
+        ret %tmp.18;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_270_39_276_0_stop:
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 257; @symbol_functiondef = [onHide,257,13,19]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 278; @symbol_functiondef = [getLatestBodyBattery,278,9,29]; @symbol_return<0> = [Lang,278,35,39]; @symbol_return<1> = [String,278,40,46]; ]
+    function getLatestBodyBattery() as Lang.String or Null {
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_278_55_296_0_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 280 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_4_282_4_if_stmt:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_8_280_90_begin:
+        symbol [ Toybox %tmp.2 280 11 17 ];
+        %tmp.2 = getv ? :Toybox;
+        %tmp.4 = const :SensorHistory;
+        symbol [ SensorHistory %tmp.4 280 23 36 const ];
+        %tmp.5 = canhazplz %tmp.2 %tmp.4;
+        %tmp.6 = not %tmp.5;
+        bt %tmp.6 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_4_282_4_if_true;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_41_280_90_false:
+        symbol [ Toybox %tmp.8 280 43 49 ];
+        %tmp.8 = getv ? :Toybox;
+        %tmp.9 = as %tmp.8 { (interface { var SensorHistory; }) };
+        symbol [ SensorHistory %tmp.10 280 50 63 ];
+        %tmp.10 = getv %tmp.9 :SensorHistory;
+        %tmp.12 = const :getBodyBatteryHistory;
+        symbol [ getBodyBatteryHistory %tmp.12 280 69 90 const ];
+        %tmp.13 = canhazplz %tmp.10 %tmp.12;
+        %tmp.14 = not %tmp.13;
+        push %tmp.14;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_41_280_90_end:
+        %tmp.15 = phi [%tmp.6 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_8_280_90_begin] [%tmp.14 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_41_280_90_false] [%tmp.15 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_41_280_90_end];
+        bf %tmp.15 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_4_282_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_4_282_4_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_93_282_4_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 281 8 ]
+        %tmp.16 = null;
+        ret %tmp.16;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_93_282_4_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_4_282_4_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_280_4_282_4_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 285 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_278_55_296_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_278_55_296_0_stop" ]
+        %it.1 = local;
+        symbol [ it %it.1 285 8 10 ];
+        symbol [ SensorHistory %tmp.17 285 13 26 ];
+        %tmp.17 = getm $.Toybox.SensorHistory;
+        symbol [ getBodyBatteryHistory %tmp.18 285 27 48 ];
+        %tmp.18 = getv function %tmp.17 :getBodyBatteryHistory;
+        %tmp.19 = newd 2;
+        %tmp.21 = const :period;
+        symbol [ period %tmp.21 286 9 15 const ];
+        %tmp.22 = 1;
+        %tmp.23 = dup %tmp.19;
+        %tmp.24 = aputv %tmp.23 %tmp.21 %tmp.22;
+        %tmp.26 = const :order;
+        symbol [ order %tmp.26 287 9 14 const ];
+        symbol [ SensorHistory %tmp.27 287 19 32 ];
+        %tmp.27 = getm $.Toybox.SensorHistory;
+        symbol [ ORDER_NEWEST_FIRST %tmp.28 287 33 51 ];
+        %tmp.28 = getv %tmp.27 :ORDER_NEWEST_FIRST;
+        %tmp.29 = dup %tmp.24;
+        %tmp.30 = aputv %tmp.29 %tmp.26 %tmp.28;
+        %tmp.31 = invoke %tmp.17 %tmp.18(%tmp.30);
+        lputv %it.1 %tmp.31;
+        symbol [ it %it.1 285 8 10 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 290 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_290_4_290_35_if_stmt:
+        %tmp.32 = lgetv %it.1;
+        symbol [ it %tmp.32 290 8 10 ];
+        %tmp.33 = null;
+        %tmp.34 = eq %tmp.32 %tmp.33;
+        bf %tmp.34 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_290_4_290_35_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_290_4_290_35_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_290_20_290_35_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 290 22 ]
+        %tmp.35 = null;
+        ret %tmp.35;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_290_20_290_35_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_290_4_290_35_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_290_4_290_35_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 291 4 ]
+        [ "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_278_55_296_0_start" "C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_278_55_296_0_stop" ]
+        %sample.2 = local;
+        symbol [ sample %sample.2 291 8 14 ];
+        %tmp.36 = lgetv %it.1;
+        symbol [ it %tmp.36 291 17 19 ];
+        symbol [ next %tmp.37 291 20 24 ];
+        %tmp.37 = getv function %tmp.36 :next;
+        %tmp.38 = invoke %tmp.36 %tmp.37();
+        lputv %sample.2 %tmp.38;
+        symbol [ sample %sample.2 291 8 14 ];
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 292 4 ]
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_292_4_292_39_if_stmt:
+        %tmp.39 = lgetv %sample.2;
+        symbol [ sample %tmp.39 292 8 14 ];
+        %tmp.40 = null;
+        %tmp.41 = eq %tmp.39 %tmp.40;
+        bf %tmp.41 @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_292_4_292_39_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_292_4_292_39_if_true:
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_292_24_292_39_start:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 292 26 ]
+        %tmp.42 = null;
+        ret %tmp.42;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_292_24_292_39_stop:
+        goto @C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_292_4_292_39_if_end;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_292_4_292_39_if_end:
+[ "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc" 295 4 ]
+        %tmp.43 = lgetv %sample.2;
+        symbol [ sample %tmp.43 295 11 17 ];
+        symbol [ data %tmp.44 295 18 22 ];
+        %tmp.44 = getv %tmp.43 :data;
+        symbol [ toNumber %tmp.45 295 23 31 ];
+        %tmp.45 = getv function %tmp.44 :toNumber;
+        %tmp.46 = invoke %tmp.44 %tmp.45();
+        symbol [ toString %tmp.47 295 34 42 ];
+        %tmp.47 = getv function %tmp.46 :toString;
+        %tmp.48 = invoke %tmp.46 %tmp.47();
+        %tmp.49 = "%";
+        %tmp.50 = add %tmp.48 %tmp.49;
+        ret %tmp.50;
+C__Users_jwbma_Documents_GarminApps_jwblock_source_jwblockView_mc_278_55_296_0_stop:
+    }
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 304; @symbol_functiondef = [onHide,304,13,19]; ]
     function onHide() as Void {
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 261; @symbol_functiondef = [onExitSleep,261,13,24]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 308; @symbol_functiondef = [onExitSleep,308,13,24]; ]
     function onExitSleep() as Void {
     }
-    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 265; @symbol_functiondef = [onEnterSleep,265,13,25]; ]
+    [ @file = "C:\Users\jwbma\Documents\GarminApps\jwblock\source\jwblockView.mc"; @line = 312; @symbol_functiondef = [onEnterSleep,312,13,25]; ]
     function onEnterSleep() as Void {
     }
 }

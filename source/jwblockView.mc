@@ -7,6 +7,8 @@ using Toybox.Time;
 using Toybox.Time.Gregorian;
 using Toybox.ActivityMonitor;
 using Toybox.Weather;
+using Toybox.SensorHistory;
+
 
 class jwblockView extends WatchUi.WatchFace {
 
@@ -28,11 +30,15 @@ class jwblockView extends WatchUi.WatchFace {
     var currentInfo;
     var actInfo;
     var weatherInfo;
+    var systemInfo;
 
     var currentHR;
     var currentCals;
     var currentSteps;
     var currentTemp;
+    var currentBatt;
+    var lastBodyBattStr as String = "--";
+
 
 function initialize() {
     WatchUi.WatchFace.initialize();
@@ -89,28 +95,38 @@ function onUpdate(dc as Dc) as Void {
 
     drawTime(dc, "12:34"); // Test
 
-    dc.drawBitmap(100, 310, calsIcon);
-    dc.drawBitmap(200, 310, hrIcon);
-    dc.drawBitmap(300, 310, stepsIcon);
+    dc.drawBitmap(105, 295, calsIcon);
+    dc.drawBitmap(205, 295, hrIcon);
+    dc.drawBitmap(310, 295, stepsIcon);
 
     dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
 
     currentInfo = Toybox.Activity.getActivityInfo();
     actInfo = ActivityMonitor.getInfo();
     weatherInfo = Toybox.Weather.getCurrentConditions();
+    systemInfo = Toybox.System.getSystemStats();
 
-    dc.drawText(223, 75, smallFont, getShortDate(), Graphics.TEXT_JUSTIFY_CENTER);
+    dc.drawText(220, 75, smallFont, getShortDate(), Graphics.TEXT_JUSTIFY_RIGHT);
+
+    dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
+
+    if (systemInfo != null) {
+        var battString = systemInfo.battery.toNumber().toString() + "%";
+        dc.drawText(230, 405, smallFont, battString, Graphics.TEXT_JUSTIFY_LEFT);
+    }
+
+    dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
 
     if (weatherInfo != null) {
         currentTemp = weatherInfo.temperature;
         var tempString = formatTempF(currentTemp);
-        dc.drawText(223, 20, smallFont, tempString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(220, 20, smallFont, tempString, Graphics.TEXT_JUSTIFY_RIGHT);
     }
 
     if (actInfo.calories != null) {
         currentCals = actInfo.calories;
         var calsString = formatNumberK(currentCals);
-        dc.drawText(123, 360, smallFont40, calsString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(123, 345, smallFont40, calsString, Graphics.TEXT_JUSTIFY_CENTER);
     } else {
         System.println("Steps is Null!");
     }
@@ -118,7 +134,7 @@ function onUpdate(dc as Dc) as Void {
         if (currentInfo.currentHeartRate != null) {
         currentHR = currentInfo.currentHeartRate;
         var hrString = currentHR.toString(); // Convert Number to String
-        dc.drawText(223, 360, smallFont40, hrString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(233, 345, smallFont40, hrString, Graphics.TEXT_JUSTIFY_CENTER);
     } else {
         System.println("Heart rate is Null!");
     }
@@ -126,10 +142,24 @@ function onUpdate(dc as Dc) as Void {
     if (actInfo.steps != null) {
         currentSteps = actInfo.steps;
         var stepsString = formatNumberK(currentSteps);
-        dc.drawText(323, 360, smallFont40, stepsString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(330, 345, smallFont40, stepsString, Graphics.TEXT_JUSTIFY_CENTER);
     } else {
         System.println("Steps is Null!");
     }
+
+        // ==== BODY BATTERY (new) ====
+    try {
+        var bb = getLatestBodyBattery(); // may be null
+        if (bb != null) {
+            lastBodyBattStr = bb.toString(); // cache latest good value
+        }
+    } catch (ex) {
+        System.println("BodyBattery err: " + ex);
+        // keep lastBodyBattStr
+    }
+
+    dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
+    dc.drawText(290, 50, smallFont, lastBodyBattStr, Graphics.TEXT_JUSTIFY_LEFT);
 
 }
 
@@ -240,13 +270,30 @@ function formatTempF(celsius as Lang.Numeric) as Lang.String {
 function getShortDate() as Lang.String {
     var today = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
 
-
-    var dayName = today.day_of_week;            // already "Wed"
     var monthName = today.month;    // still already "Aug"
 
-    return dayName + ", " + monthName + " " + today.day.toString();
+    return monthName + " " + today.day.toString();
 }
 
+function getLatestBodyBattery() as Lang.String or Null {
+    // Guard for devices/SDKs that don’t support Body Battery
+    if (! (Toybox has :SensorHistory) || !(Toybox.SensorHistory has :getBodyBatteryHistory)) {
+        return null;
+    }
+
+    // Ask for just ONE entry, newest first (efficient)
+    var it = SensorHistory.getBodyBatteryHistory({
+        :period => 1,
+        :order  => SensorHistory.ORDER_NEWEST_FIRST
+    });
+
+    if (it == null) { return null; }
+    var sample = it.next();
+    if (sample == null) { return null; }
+
+    // sample.data is an integer 0..100
+    return sample.data.toNumber().toString() + "%";
+}
 
 
 

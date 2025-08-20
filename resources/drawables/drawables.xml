@@ -16,8 +16,8 @@
     <bitmap id="GreenSimple" filename="GreenSimple.png" />
     <bitmap id="GreenTop" filename="GreenTop.png" dithering="none" />
     <bitmap id="GreenTrisection" filename="GreenTrisection.png" dithering="none" />
-    <bitmap id="BlackTrisection" filename="BlackTrisectionCorner.png" dithering="none" />
-    <bitmap id="HeartRateIcon" filename="heart_3d.png" />
-    <bitmap id="CalsBurnedIcon" filename="calsBurned.png" />
-    <bitmap id="StepsIcon" filename="steps.png" />
+    <bitmap id="BlackTrisection" filename="MFDoom.png" dithering="none" />
+    <bitmap id="HeartRateIcon" filename="heart_gray.png" />
+    <bitmap id="CalsBurnedIcon" filename="calsBurned_gray.png" />
+    <bitmap id="StepsIcon" filename="steps_gray.png" />
 </drawables>
