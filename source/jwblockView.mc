@@ -6,29 +6,47 @@ import Toybox.WatchUi;
 using Toybox.Time;
 using Toybox.Time.Gregorian;
 using Toybox.ActivityMonitor;
+using Toybox.Weather;
 
 class jwblockView extends WatchUi.WatchFace {
 
     var backgroundImage; // BitmapResource for Background
+    var backgroundTop;
 
     var hrIcon;
+    var calsIcon;
+    var stepsIcon;
 
     var digitImages; // Array to hold bitmaps
     
     var yellowTwo;
 
     var smallFont; 
+    var smallFont40;
+    var smallBoldFont;
 
     var currentInfo;
+    var actInfo;
+    var weatherInfo;
 
     var currentHR;
+    var currentCals;
+    var currentSteps;
+    var currentTemp;
 
 function initialize() {
     WatchUi.WatchFace.initialize();
 
+    backgroundImage = Application.loadResource(Rez.Drawables.BlackTrisection) as BitmapResource;
+    backgroundTop = Application.loadResource(Rez.Drawables.GreenTop) as BitmapResource;
+
     hrIcon = Application.loadResource(Rez.Drawables.HeartRateIcon);
+    calsIcon = Application.loadResource(Rez.Drawables.CalsBurnedIcon);
+    stepsIcon = Application.loadResource(Rez.Drawables.StepsIcon);
 
     smallFont = WatchUi.loadResource(Rez.Fonts.ArvoSmall) as Graphics.FontType;
+    smallFont40 = WatchUi.loadResource(Rez.Fonts.ArvoSmall40) as Graphics.FontType;
+    smallBoldFont = WatchUi.loadResource(Rez.Fonts.ArvoSmallBold) as Graphics.FontType;
 
     // Create an array with 11 slots (0-9 + colon)
     digitImages = new [11];
@@ -65,65 +83,54 @@ function onUpdate(dc as Dc) as Void {
 
     dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
     dc.clear();
+
+    dc.drawBitmap(0,0, backgroundImage); 
+
+
     drawTime(dc, "12:34"); // Test
 
-    dc.drawBitmap(100, 300, hrIcon);
+    dc.drawBitmap(100, 310, calsIcon);
+    dc.drawBitmap(200, 310, hrIcon);
+    dc.drawBitmap(300, 310, stepsIcon);
 
     dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
 
     currentInfo = Toybox.Activity.getActivityInfo();
+    actInfo = ActivityMonitor.getInfo();
+    weatherInfo = Toybox.Weather.getCurrentConditions();
 
-    if (currentInfo.currentHeartRate != null) {
+    dc.drawText(223, 75, smallFont, getShortDate(), Graphics.TEXT_JUSTIFY_CENTER);
+
+    if (weatherInfo != null) {
+        currentTemp = weatherInfo.temperature;
+        var tempString = formatTempF(currentTemp);
+        dc.drawText(223, 20, smallFont, tempString, Graphics.TEXT_JUSTIFY_CENTER);
+    }
+
+    if (actInfo.calories != null) {
+        currentCals = actInfo.calories;
+        var calsString = formatNumberK(currentCals);
+        dc.drawText(123, 360, smallFont40, calsString, Graphics.TEXT_JUSTIFY_CENTER);
+    } else {
+        System.println("Steps is Null!");
+    }
+
+        if (currentInfo.currentHeartRate != null) {
         currentHR = currentInfo.currentHeartRate;
         var hrString = currentHR.toString(); // Convert Number to String
-        dc.drawText(123, 350, smallFont, hrString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(223, 360, smallFont40, hrString, Graphics.TEXT_JUSTIFY_CENTER);
     } else {
         System.println("Heart rate is Null!");
     }
 
+    if (actInfo.steps != null) {
+        currentSteps = actInfo.steps;
+        var stepsString = formatNumberK(currentSteps);
+        dc.drawText(323, 360, smallFont40, stepsString, Graphics.TEXT_JUSTIFY_CENTER);
+    } else {
+        System.println("Steps is Null!");
+    }
 
-    // dc.drawText(123, 350, smallFont, "100", Graphics.TEXT_JUSTIFY_CENTER);
-
-
-
-
-    // dc.drawBitmap(0, 0, backgroundImage);
-
-    // var font = WatchUi.loadResource(Rez.Fonts.ArvoTest) as Graphics.FontType;
-
-    // System.println("Font loaded? " + (font != null));
-
-
-    // Get current heart rate sample
-
-// var heartRate = Toybox.Activity.getActivityInfo().currentHeartRate;
-// if (heartRate != null) {
-//     System.println("Heart Rate: " + heartRate);
-//     dc.drawText(100, 340, font, heartRate, Graphics.TEXT_JUSTIFY_LEFT);
-// } else {
-//     System.println("Heart rate not available");
-// }
-
-//    System.println("Heart Rate : " + heartRate);
-
-//     dc.drawText(100, 340, font, "100", Graphics.TEXT_JUSTIFY_LEFT);
-
-    // dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-
-    // var nowInfo = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
-    // var hour = nowInfo.hour;
-    // var minute = nowInfo.min;
-    // var clockTime = System.getClockTime();
-    // var timeString = Lang.format("$1$:$2$", [clockTime.hour, clockTime.min.format("%02d")]);
-
-    // System.println("Time string: " + timeString);
-
-    // // ✅ Use getTextWidth for bitmap fonts
-    // var textWidth = 90;
-    // var x = (454) / 2;
-    // var y = (454 -162) / 2;
-
-    // dc.drawText(x, y, font, timeString, Graphics.TEXT_JUSTIFY_CENTER);
 }
 
 
@@ -160,7 +167,7 @@ function drawTime(dc as Dc, timeString as String) as Void {
 
     // Centering for 454x454 screen
     var x = (454 - totalWidth) / 2;
-    var y = (454 - 138) / 2;
+    var y = (454 - 118) / 2;
 
     // Draw each digit
     for (var i = 0; i < timeString.length(); i++) {
@@ -195,6 +202,51 @@ function drawTime(dc as Dc, timeString as String) as Void {
         x += img.getWidth() + spacing;
     }
 }
+
+
+
+function formatNumberK(value as Lang.Number) as Lang.String {
+    if (value >= 1000) {
+        // Convert to integer tenths of a thousand
+        var tenths = (value / 100) as Number; // e.g., 1300 -> 13
+        var mainPart = tenths / 10;           // e.g., 1
+        var decimalPart = tenths % 10;        // e.g., 3
+
+        // If divisible by 10, show without decimal
+        if (decimalPart == 0) {
+            return mainPart.toString() + "k"; // e.g., 1k
+        } else {
+            return mainPart.toString() + "." + decimalPart.toString() + "k"; // e.g., 1.3k
+        }
+    } else {
+        return value.toString();
+    }
+}
+
+
+function formatTempF(celsius as Lang.Numeric) as Lang.String {
+    if (celsius == null) {
+        return "--F";
+    }
+
+    // Convert and round
+    var fahrenheit = (celsius * 9) / 5 + 32;
+    var rounded = (fahrenheit + 0.5).toNumber(); // round to int
+
+    // Return as string with F
+    return rounded.toString() + "°F";
+}
+
+function getShortDate() as Lang.String {
+    var today = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
+
+
+    var dayName = today.day_of_week;            // already "Wed"
+    var monthName = today.month;    // still already "Aug"
+
+    return dayName + ", " + monthName + " " + today.day.toString();
+}
+
 
 
 

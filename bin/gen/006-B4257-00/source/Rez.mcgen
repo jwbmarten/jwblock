@@ -20,6 +20,12 @@ module Rez {
         (:initialized) var block_colon as ResourceId;
         (:initialized) var SimpleGradientTest as ResourceId;
         (:initialized) var GreenSimple as ResourceId;
+        (:initialized) var GreenTop as ResourceId;
+        (:initialized) var GreenTrisection as ResourceId;
+        (:initialized) var BlackTrisection as ResourceId;
+        (:initialized) var HeartRateIcon as ResourceId;
+        (:initialized) var CalsBurnedIcon as ResourceId;
+        (:initialized) var StepsIcon as ResourceId;
         (:initialized) var stillPic as ResourceId;
         (:initialized) var firstMovePic as ResourceId;
         (:initialized) var seconMovePic as ResourceId;
@@ -29,9 +35,9 @@ module Rez {
     } // Drawables
 
     module Fonts {
-        (:initialized) var TIFFontLarge as ResourceId;
-        (:initialized) var TIFFontSmall as ResourceId;
-        (:initialized) var TIFFontTiny as ResourceId;
+        (:initialized) var ArvoTest as ResourceId;
+        (:initialized) var ArvoSmall as ResourceId;
+        (:initialized) var ArvoSmallBold as ResourceId;
     } // Fonts
 
     module Strings {

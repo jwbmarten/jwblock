@@ -1,4 +1,7 @@
 <fonts>
     <font id="ArvoTest" filename="arvo_test.fnt"/>
     <font id="ArvoSmall" filename="arvo_small34.fnt" />
+    <font id="ArvoSmall40" filename="arvo_40.fnt" />
+    <font id="ArvoSmallBold" filename="arvo_bold34.fnt" />
+
 </fonts>
