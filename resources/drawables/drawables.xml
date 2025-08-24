@@ -3,7 +3,6 @@
     <bitmap id="block_0" filename="zero_yellow_dark60.png" dithering="none" />
     <bitmap id="block_1" filename="one_yellow_dark60.png" dithering="none" />
     <bitmap id="block_2" filename="two_yellow_dark60.png" dithering="none" />
-    <bitmap id="block_2_yellow" filename="twoyellow.png" />
     <bitmap id="block_3" filename="three_yellow_dark60.png" dithering="none" />
     <bitmap id="block_4" filename="four_yellow_dark60.png" dithering="none" />
     <bitmap id="block_5" filename="five_yellow_dark60.png" dithering="none" />
@@ -16,7 +15,7 @@
     <bitmap id="GreenSimple" filename="GreenSimple.png" />
     <bitmap id="GreenTop" filename="GreenTop.png" dithering="none" />
     <bitmap id="GreenTrisection" filename="GreenTrisection.png" dithering="none" />
-    <bitmap id="BlackTrisection" filename="MFDoom.png" dithering="none" />
+    <bitmap id="BlackTrisection" filename="MFDoomCircles.png" dithering="none" />
     <bitmap id="HeartRateIcon" filename="heart_gray.png" />
     <bitmap id="CalsBurnedIcon" filename="calsBurned_gray.png" />
     <bitmap id="StepsIcon" filename="steps_gray.png" />

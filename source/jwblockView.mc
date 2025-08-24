@@ -12,6 +12,12 @@ using Toybox.SensorHistory;
 
 class jwblockView extends WatchUi.WatchFace {
 
+    var screenWidth;
+    var screenHeight;
+    var scaleFactor;
+    var centerX;
+    var centerY;
+
     var backgroundImage; // BitmapResource for Background
     var backgroundTop;
 
@@ -39,11 +45,28 @@ class jwblockView extends WatchUi.WatchFace {
     var currentBatt;
     var lastBodyBattStr as String = "--";
 
+    var temp_posX;
+    var temp_posY;
+    var date_posX;
+    var date_posY;
+    var bb_posX;
+    var bb_posY;
+
+    var hr_posX;
+    var hr_posY;
+    var cals_posX;
+    var cals_posY;
+    var steps_posX;
+    var steps_posY;
+
+    var pow_posX;
+    var pow_posY;
+
 
 function initialize() {
     WatchUi.WatchFace.initialize();
 
-    backgroundImage = Application.loadResource(Rez.Drawables.BlackTrisection) as BitmapResource;
+    backgroundImage = Application.loadResource(Rez.Drawables.Background) as BitmapResource;
     backgroundTop = Application.loadResource(Rez.Drawables.GreenTop) as BitmapResource;
 
     hrIcon = Application.loadResource(Rez.Drawables.HeartRateIcon);
@@ -51,7 +74,7 @@ function initialize() {
     stepsIcon = Application.loadResource(Rez.Drawables.StepsIcon);
 
     smallFont = WatchUi.loadResource(Rez.Fonts.ArvoSmall) as Graphics.FontType;
-    smallFont40 = WatchUi.loadResource(Rez.Fonts.ArvoSmall40) as Graphics.FontType;
+    smallFont40 = WatchUi.loadResource(Rez.Fonts.Noodle42) as Graphics.FontType;
     smallBoldFont = WatchUi.loadResource(Rez.Fonts.ArvoSmallBold) as Graphics.FontType;
 
     // Create an array with 11 slots (0-9 + colon)
@@ -70,12 +93,40 @@ function initialize() {
     digitImages[10] = Application.loadResource(Rez.Drawables.block_colon) as BitmapResource;
 
 
+    temp_posX = 210.0;
+    temp_posY = 20.0;
+    date_posX = 210.0;
+    date_posY = 65.0;
+    bb_posX = 290.0;
+    bb_posY = 50.0;
+
+    cals_posX = 122.0;
+    cals_posY = 335.0;
+    hr_posX = 228.0;
+    hr_posY = 335.0;
+    steps_posX = 335.0;
+    steps_posY = 335.0;
+
+    pow_posX = 230.0;
+    pow_posY = 400.0;
+
+
 }
  
     // Load your resources here
     function onLayout(dc as Dc) as Void {
 
+    screenWidth = dc.getWidth();
+    screenHeight = dc.getHeight();
+
+    scaleFactor = (screenWidth/454.0);
+    centerX = (screenWidth/2);
+    centerY = (screenHeight/2);
+
     }
+
+    function scaleX(x as Float) { return x * scaleFactor;}
+    function scaleY(y as Float) { return y * scaleFactor;}
 
     // Called when this View is brought to the foreground. Restore
     // the state of this View and prepare it to be shown. This includes
@@ -86,6 +137,8 @@ function initialize() {
     // Update the view
 function onUpdate(dc as Dc) as Void {
 
+    
+
 
     dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
     dc.clear();
@@ -95,9 +148,9 @@ function onUpdate(dc as Dc) as Void {
 
     drawTime(dc, "12:34"); // Test
 
-    dc.drawBitmap(105, 295, calsIcon);
-    dc.drawBitmap(205, 295, hrIcon);
-    dc.drawBitmap(310, 295, stepsIcon);
+    // dc.drawBitmap(105, 290, calsIcon);
+    // dc.drawBitmap(205, 290, hrIcon);
+    // dc.drawBitmap(310, 290, stepsIcon);
 
     dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
 
@@ -106,13 +159,13 @@ function onUpdate(dc as Dc) as Void {
     weatherInfo = Toybox.Weather.getCurrentConditions();
     systemInfo = Toybox.System.getSystemStats();
 
-    dc.drawText(220, 75, smallFont, getShortDate(), Graphics.TEXT_JUSTIFY_RIGHT);
+    dc.drawText(scaleX(date_posX), scaleY(date_posY), smallFont40, getShortDate(), Graphics.TEXT_JUSTIFY_RIGHT);
 
     dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
 
     if (systemInfo != null) {
         var battString = systemInfo.battery.toNumber().toString() + "%";
-        dc.drawText(230, 405, smallFont, battString, Graphics.TEXT_JUSTIFY_LEFT);
+        dc.drawText(scaleX(pow_posX), scaleY(pow_posY), smallFont40, battString, Graphics.TEXT_JUSTIFY_LEFT);
     }
 
     dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
@@ -120,21 +173,21 @@ function onUpdate(dc as Dc) as Void {
     if (weatherInfo != null) {
         currentTemp = weatherInfo.temperature;
         var tempString = formatTempF(currentTemp);
-        dc.drawText(220, 20, smallFont, tempString, Graphics.TEXT_JUSTIFY_RIGHT);
+        dc.drawText(scaleX(temp_posX), scaleY(temp_posY), smallFont40, tempString, Graphics.TEXT_JUSTIFY_RIGHT);
     }
 
     if (actInfo.calories != null) {
         currentCals = actInfo.calories;
         var calsString = formatNumberK(currentCals);
-        dc.drawText(123, 345, smallFont40, calsString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(scaleX(cals_posX), scaleY(cals_posY), smallFont40, calsString, Graphics.TEXT_JUSTIFY_CENTER);
     } else {
-        System.println("Steps is Null!");
+        System.println("Cals is Null!");
     }
 
         if (currentInfo.currentHeartRate != null) {
         currentHR = currentInfo.currentHeartRate;
         var hrString = currentHR.toString(); // Convert Number to String
-        dc.drawText(233, 345, smallFont40, hrString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(scaleX(hr_posX), scaleY(hr_posY), smallFont40, hrString, Graphics.TEXT_JUSTIFY_CENTER);
     } else {
         System.println("Heart rate is Null!");
     }
@@ -142,7 +195,7 @@ function onUpdate(dc as Dc) as Void {
     if (actInfo.steps != null) {
         currentSteps = actInfo.steps;
         var stepsString = formatNumberK(currentSteps);
-        dc.drawText(330, 345, smallFont40, stepsString, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(scaleX(steps_posX), scaleY(steps_posY), smallFont40, stepsString, Graphics.TEXT_JUSTIFY_CENTER);
     } else {
         System.println("Steps is Null!");
     }
@@ -159,7 +212,7 @@ function onUpdate(dc as Dc) as Void {
     }
 
     dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-    dc.drawText(290, 50, smallFont, lastBodyBattStr, Graphics.TEXT_JUSTIFY_LEFT);
+    dc.drawText(scaleX(bb_posX), scaleY(bb_posY), smallFont40, lastBodyBattStr, Graphics.TEXT_JUSTIFY_LEFT);
 
 }
 
@@ -195,9 +248,9 @@ function drawTime(dc as Dc, timeString as String) as Void {
 
     totalWidth -= spacing;
 
-    // Centering for 454x454 screen
-    var x = (454 - totalWidth) / 2;
-    var y = (454 - 118) / 2;
+    // Centering
+    var x = centerX - (digitImages[0].getWidth() * 2.5);
+    var y = scaleY(163.0);
 
     // Draw each digit
     for (var i = 0; i < timeString.length(); i++) {

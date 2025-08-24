@@ -9,7 +9,6 @@ module Rez {
         (:initialized) var block_0 as ResourceId;
         (:initialized) var block_1 as ResourceId;
         (:initialized) var block_2 as ResourceId;
-        (:initialized) var block_2_yellow as ResourceId;
         (:initialized) var block_3 as ResourceId;
         (:initialized) var block_4 as ResourceId;
         (:initialized) var block_5 as ResourceId;
@@ -26,11 +25,7 @@ module Rez {
         (:initialized) var HeartRateIcon as ResourceId;
         (:initialized) var CalsBurnedIcon as ResourceId;
         (:initialized) var StepsIcon as ResourceId;
-        (:initialized) var stillPic as ResourceId;
-        (:initialized) var firstMovePic as ResourceId;
-        (:initialized) var seconMovePic as ResourceId;
-        (:initialized) var thirdMovePic as ResourceId;
-        (:initialized) var fourthMovePic as ResourceId;
+        (:initialized) var Background as ResourceId;
         (:initialized) var LauncherIcon as ResourceId;
     } // Drawables
 
@@ -39,6 +34,7 @@ module Rez {
         (:initialized) var ArvoSmall as ResourceId;
         (:initialized) var ArvoSmall40 as ResourceId;
         (:initialized) var ArvoSmallBold as ResourceId;
+        (:initialized) var Noodle42 as ResourceId;
     } // Fonts
 
     module Strings {

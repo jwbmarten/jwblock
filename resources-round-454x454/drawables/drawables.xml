@@ -1,10 +1,15 @@
 <drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
-    <bitmap id="LauncherIcon" filename="launcher.png" />
-    <bitmap id="stillPic" filename="0.png" dithering="none"/>
-    <bitmap id="firstMovePic" filename="1.png" dithering="none"/>
-    <bitmap id="seconMovePic" filename="2.png" dithering="none"/>
-    <bitmap id="thirdMovePic" filename="3.png" dithering="none"/>
-    <bitmap id="fourthMovePic" filename="4.png" dithering="none"/>
-
+    <bitmap id="Background" filename="Doom_Vector.png" dithering="none" />
+    <bitmap id="block_0" filename="zero_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_1" filename="one_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_2" filename="two_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_3" filename="three_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_4" filename="four_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_5" filename="five_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_6" filename="six_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_7" filename="seven_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_8" filename="eight_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_9" filename="nine_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="block_colon" filename="colon_yellow_dark_vector.png" dithering="none" />
 
 </drawables>
