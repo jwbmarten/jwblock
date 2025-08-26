@@ -11,5 +11,12 @@
     <bitmap id="block_8" filename="eight_yellow_dark_vector.png" dithering="none" />
     <bitmap id="block_9" filename="nine_yellow_dark_vector.png" dithering="none" />
     <bitmap id="block_colon" filename="colon_yellow_dark_vector.png" dithering="none" />
+    <bitmap id="background_Sunday" filename="Doom_Vector_Sunday.png" dithering="none" />
+    <bitmap id="background_Monday" filename="Doom_Vector_Monday.png" dithering="none" />
+    <bitmap id="background_Tuesday" filename="Doom_Vector_Tuesday.png" dithering="none" />
+    <bitmap id="background_Wednesday" filename="Doom_Vector_Wednesday.png" dithering="none" />
+    <bitmap id="background_Thursday" filename="Doom_Vector_Thursday.png" dithering="none" />
+    <bitmap id="background_Friday" filename="Doom_Vector_Friday.png" dithering="none" />
+    <bitmap id="background_Saturday" filename="Doom_Vector_Saturday.png" dithering="none" />
 
 </drawables>

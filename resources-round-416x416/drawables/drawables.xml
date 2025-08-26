@@ -1,4 +1,25 @@
 <drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
     <bitmap id="Background" filename="Doom_Vector416.png" dithering="none" />
 
+    <bitmap id="block_0" filename="zero_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_1" filename="one_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_2" filename="two_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_3" filename="three_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_4" filename="four_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_5" filename="five_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_6" filename="six_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_7" filename="seven_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_8" filename="eight_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_9" filename="nine_yellow_dark_vector_55.png" dithering="none" />
+    <bitmap id="block_colon" filename="colon_yellow_dark_vector_55.png" dithering="none" />
+
+    <bitmap id="background_Sunday" filename="Doom_Vector_Sunday_416.png" dithering="none" />
+    <bitmap id="background_Monday" filename="Doom_Vector_Monday_416.png" dithering="none" />
+    <bitmap id="background_Tuesday" filename="Doom_Vector_Tuesday_416.png" dithering="none" />
+    <bitmap id="background_Wednesday" filename="Doom_Vector_Wednesday_416.png" dithering="none" />
+    <bitmap id="background_Thursday" filename="Doom_Vector_Thursday_416.png" dithering="none" />
+    <bitmap id="background_Friday" filename="Doom_Vector_Friday_416.png" dithering="none" />
+    <bitmap id="background_Saturday" filename="Doom_Vector_Saturday_416.png" dithering="none" />
+
 </drawables>
+

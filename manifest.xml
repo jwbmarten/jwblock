@@ -5,7 +5,7 @@
         Use "Monkey C: Edit Application" from the Visual Studio Code command palette
         to update the application attributes.
     -->
-    <iq:application id="d268ef25-de6a-46bd-86bf-16062040396f" type="watchface" name="@Strings.AppName" entry="jwblockApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.1.0">
+    <iq:application id="ad5c1a3b-4e3c-43d4-8f6d-a2199fbf7f98" type="watchface" name="@Strings.AppName" entry="jwblockApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.1.0">
         <!--
             Use the following from the Visual Studio Code comand palette to edit
             the build targets:
@@ -15,7 +15,11 @@
         -->
         <iq:products>
             <iq:product id="fr265"/>
+            <iq:product id="venu2"/>
+            <iq:product id="venu2plus"/>
             <iq:product id="venu3"/>
+            <iq:product id="venu3s"/>
+            <iq:product id="vivoactive6"/>
         </iq:products>
         <!--
             Use "Monkey C: Edit Permissions" from the Visual Studio Code command

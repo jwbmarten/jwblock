@@ -25,7 +25,8 @@ class jwblockView extends WatchUi.WatchFace {
     var calsIcon;
     var stepsIcon;
 
-    var digitImages; // Array to hold bitmaps
+    var digitImages; // Array to hold bitmaps for time digits
+    var backgroundImages; // Array to hold day dependent background
     
     var yellowTwo;
 
@@ -66,7 +67,6 @@ class jwblockView extends WatchUi.WatchFace {
 function initialize() {
     WatchUi.WatchFace.initialize();
 
-    backgroundImage = Application.loadResource(Rez.Drawables.Background) as BitmapResource;
     backgroundTop = Application.loadResource(Rez.Drawables.GreenTop) as BitmapResource;
 
     hrIcon = Application.loadResource(Rez.Drawables.HeartRateIcon);
@@ -92,22 +92,33 @@ function initialize() {
     digitImages[9] = Application.loadResource(Rez.Drawables.block_9) as BitmapResource;
     digitImages[10] = Application.loadResource(Rez.Drawables.block_colon) as BitmapResource;
 
+    // Create an array with 7 slots (One for each day of the week)
+    backgroundImages = new[7];
+
+    backgroundImages[0] = Application.loadResource(Rez.Drawables.background_Sunday) as BitmapResource;
+    backgroundImages[1] = Application.loadResource(Rez.Drawables.background_Monday) as BitmapResource;
+    backgroundImages[2] = Application.loadResource(Rez.Drawables.background_Tuesday) as BitmapResource;
+    backgroundImages[3] = Application.loadResource(Rez.Drawables.background_Wednesday) as BitmapResource;
+    backgroundImages[4] = Application.loadResource(Rez.Drawables.background_Thursday) as BitmapResource;
+    backgroundImages[5] = Application.loadResource(Rez.Drawables.background_Friday) as BitmapResource;
+    backgroundImages[6] = Application.loadResource(Rez.Drawables.background_Saturday) as BitmapResource;
+
 
     temp_posX = 210.0;
-    temp_posY = 20.0;
+    temp_posY = 17.0;
     date_posX = 210.0;
-    date_posY = 65.0;
+    date_posY = 62.0;
     bb_posX = 290.0;
-    bb_posY = 50.0;
+    bb_posY = 46.0;
 
     cals_posX = 122.0;
-    cals_posY = 335.0;
+    cals_posY = 330.0;
     hr_posX = 228.0;
-    hr_posY = 335.0;
+    hr_posY = 330.0;
     steps_posX = 335.0;
-    steps_posY = 335.0;
+    steps_posY = 330.0;
 
-    pow_posX = 230.0;
+    pow_posX = 227.0;
     pow_posY = 400.0;
 
 
@@ -143,7 +154,8 @@ function onUpdate(dc as Dc) as Void {
     dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
     dc.clear();
 
-    dc.drawBitmap(0,0, backgroundImage); 
+    // dc.drawBitmap(0,0, backgroundImage); 
+    drawBackground(dc);
 
 
     drawTime(dc, "12:34"); // Test
@@ -217,7 +229,16 @@ function onUpdate(dc as Dc) as Void {
 }
 
 
+function drawBackground(dc as Dc) as Void {
 
+    var today = Gregorian.info(Time.now(), Time.FORMAT_SHORT);
+
+    dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
+    dc.clear();
+
+    dc.drawBitmap(0,0, backgroundImages[today.day_of_week - 1]); 
+
+}
 
 
 function drawTime(dc as Dc, timeString as String) as Void {
@@ -227,6 +248,8 @@ function drawTime(dc as Dc, timeString as String) as Void {
     var nowInfo = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
     var hour = nowInfo.hour;
     var minute = nowInfo.min;
+    // var hour = 56;
+    // var minute = 99;
 
     // Hour digits
     var digitOne = hour / 10;  // tens digit

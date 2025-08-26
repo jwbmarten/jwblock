@@ -26,6 +26,13 @@ module Rez {
         (:initialized) var CalsBurnedIcon as ResourceId;
         (:initialized) var StepsIcon as ResourceId;
         (:initialized) var Background as ResourceId;
+        (:initialized) var background_Sunday as ResourceId;
+        (:initialized) var background_Monday as ResourceId;
+        (:initialized) var background_Tuesday as ResourceId;
+        (:initialized) var background_Wednesday as ResourceId;
+        (:initialized) var background_Thursday as ResourceId;
+        (:initialized) var background_Friday as ResourceId;
+        (:initialized) var background_Saturday as ResourceId;
         (:initialized) var LauncherIcon as ResourceId;
     } // Drawables
 
