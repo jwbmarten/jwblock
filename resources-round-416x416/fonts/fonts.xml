@@ -2,5 +2,9 @@
     <font id="ArvoTest" filename="arvo_test.fnt"/>
     <font id="ArvoSmall" filename="arvo_small34.fnt" />
     <font id="ArvoSmallBold" filename="arvo_bold34.fnt" />
-    <font id="Noodle42" filename="noodle42.fnt" />
+    <font id="tempAndDateFont" filename="bebas44.fnt" />
+    <font id="Time" filename="fugaz141.fnt" />
+    <font id="AMPM" filename="fugaz37.fnt" />
+    <font id="Stats" filename="bebas41.fnt" />
+    <font id="BatteryFont" filename="bebas44.fnt" />
 </fonts>

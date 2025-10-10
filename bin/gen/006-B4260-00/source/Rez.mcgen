@@ -41,7 +41,11 @@ module Rez {
         (:initialized) var ArvoSmall as ResourceId;
         (:initialized) var ArvoSmall40 as ResourceId;
         (:initialized) var ArvoSmallBold as ResourceId;
-        (:initialized) var Noodle42 as ResourceId;
+        (:initialized) var tempAndDateFont as ResourceId;
+        (:initialized) var Time as ResourceId;
+        (:initialized) var AMPM as ResourceId;
+        (:initialized) var Stats as ResourceId;
+        (:initialized) var BatteryFont as ResourceId;
     } // Fonts
 
     module Strings {

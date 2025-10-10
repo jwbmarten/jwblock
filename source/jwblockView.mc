@@ -30,9 +30,11 @@ class jwblockView extends WatchUi.WatchFace {
     
     var yellowTwo;
 
-    var smallFont; 
-    var smallFont40;
-    var smallBoldFont;
+    var tempAndDateFont;
+    var TimeFont;
+    var AMPMFont;
+    var StatsFont;
+    var BatteryFont;
 
     var currentInfo;
     var actInfo;
@@ -73,24 +75,12 @@ function initialize() {
     calsIcon = Application.loadResource(Rez.Drawables.CalsBurnedIcon);
     stepsIcon = Application.loadResource(Rez.Drawables.StepsIcon);
 
-    smallFont = WatchUi.loadResource(Rez.Fonts.ArvoSmall) as Graphics.FontType;
-    smallFont40 = WatchUi.loadResource(Rez.Fonts.Noodle42) as Graphics.FontType;
-    smallBoldFont = WatchUi.loadResource(Rez.Fonts.ArvoSmallBold) as Graphics.FontType;
+    tempAndDateFont = WatchUi.loadResource(Rez.Fonts.tempAndDateFont) as Graphics.FontType;
+    TimeFont = WatchUi.loadResource(Rez.Fonts.Time) as Graphics.FontType;
+    AMPMFont = WatchUi.loadResource(Rez.Fonts.AMPM) as Graphics.FontType;
+    StatsFont = WatchUi.loadResource(Rez.Fonts.Stats) as Graphics.FontType;
+    BatteryFont = WatchUi.loadResource(Rez.Fonts.BatteryFont) as Graphics.FontType;
 
-    // Create an array with 11 slots (0-9 + colon)
-    digitImages = new [11];
-
-    digitImages[0] = Application.loadResource(Rez.Drawables.block_0) as BitmapResource;
-    digitImages[1] = Application.loadResource(Rez.Drawables.block_1) as BitmapResource;
-    digitImages[2] = Application.loadResource(Rez.Drawables.block_2) as BitmapResource;
-    digitImages[3] = Application.loadResource(Rez.Drawables.block_3) as BitmapResource;
-    digitImages[4] = Application.loadResource(Rez.Drawables.block_4) as BitmapResource;
-    digitImages[5] = Application.loadResource(Rez.Drawables.block_5) as BitmapResource;
-    digitImages[6] = Application.loadResource(Rez.Drawables.block_6) as BitmapResource;
-    digitImages[7] = Application.loadResource(Rez.Drawables.block_7) as BitmapResource;
-    digitImages[8] = Application.loadResource(Rez.Drawables.block_8) as BitmapResource;
-    digitImages[9] = Application.loadResource(Rez.Drawables.block_9) as BitmapResource;
-    digitImages[10] = Application.loadResource(Rez.Drawables.block_colon) as BitmapResource;
 
     // Create an array with 7 slots (One for each day of the week)
     backgroundImages = new[7];
@@ -108,8 +98,8 @@ function initialize() {
     temp_posY = 17.0;
     date_posX = 210.0;
     date_posY = 62.0;
-    bb_posX = 290.0;
-    bb_posY = 46.0;
+    bb_posX = 288.0;
+    bb_posY = 48.0;
 
     cals_posX = 122.0;
     cals_posY = 330.0;
@@ -118,7 +108,7 @@ function initialize() {
     steps_posX = 335.0;
     steps_posY = 330.0;
 
-    pow_posX = 227.0;
+    pow_posX = 222.0;
     pow_posY = 400.0;
 
 
@@ -146,9 +136,7 @@ function initialize() {
     }
 
     // Update the view
-function onUpdate(dc as Dc) as Void {
-
-    
+    function onUpdate(dc as Dc) as Void {
 
 
     dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
@@ -158,11 +146,8 @@ function onUpdate(dc as Dc) as Void {
     drawBackground(dc);
 
 
-    drawTime(dc, "12:34"); // Test
+    drawTime(dc); // Test
 
-    // dc.drawBitmap(105, 290, calsIcon);
-    // dc.drawBitmap(205, 290, hrIcon);
-    // dc.drawBitmap(310, 290, stepsIcon);
 
     dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
 
@@ -171,48 +156,21 @@ function onUpdate(dc as Dc) as Void {
     weatherInfo = Toybox.Weather.getCurrentConditions();
     systemInfo = Toybox.System.getSystemStats();
 
-    dc.drawText(scaleX(date_posX), scaleY(date_posY), smallFont40, getShortDate(), Graphics.TEXT_JUSTIFY_RIGHT);
+    //////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    /////////////////////////////// TOP BANNER ////////////////////
 
-    dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
+    ////////// Draw DATE
+    dc.drawText(scaleX(date_posX), scaleY(date_posY), tempAndDateFont, getShortDate(), Graphics.TEXT_JUSTIFY_RIGHT);
 
-    if (systemInfo != null) {
-        var battString = systemInfo.battery.toNumber().toString() + "%";
-        dc.drawText(scaleX(pow_posX), scaleY(pow_posY), smallFont40, battString, Graphics.TEXT_JUSTIFY_LEFT);
-    }
 
-    dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-
+    ////////// Draw TEMPERATURE
     if (weatherInfo != null) {
         currentTemp = weatherInfo.temperature;
         var tempString = formatTempF(currentTemp);
-        dc.drawText(scaleX(temp_posX), scaleY(temp_posY), smallFont40, tempString, Graphics.TEXT_JUSTIFY_RIGHT);
+        dc.drawText(scaleX(temp_posX), scaleY(temp_posY), tempAndDateFont, tempString, Graphics.TEXT_JUSTIFY_RIGHT);
     }
 
-    if (actInfo.calories != null) {
-        currentCals = actInfo.calories;
-        var calsString = formatNumberK(currentCals);
-        dc.drawText(scaleX(cals_posX), scaleY(cals_posY), smallFont40, calsString, Graphics.TEXT_JUSTIFY_CENTER);
-    } else {
-        System.println("Cals is Null!");
-    }
-
-        if (currentInfo.currentHeartRate != null) {
-        currentHR = currentInfo.currentHeartRate;
-        var hrString = currentHR.toString(); // Convert Number to String
-        dc.drawText(scaleX(hr_posX), scaleY(hr_posY), smallFont40, hrString, Graphics.TEXT_JUSTIFY_CENTER);
-    } else {
-        System.println("Heart rate is Null!");
-    }
-
-    if (actInfo.steps != null) {
-        currentSteps = actInfo.steps;
-        var stepsString = formatNumberK(currentSteps);
-        dc.drawText(scaleX(steps_posX), scaleY(steps_posY), smallFont40, stepsString, Graphics.TEXT_JUSTIFY_CENTER);
-    } else {
-        System.println("Steps is Null!");
-    }
-
-        // ==== BODY BATTERY (new) ====
+    ////////// Draw BODY BATTERY
     try {
         var bb = getLatestBodyBattery(); // may be null
         if (bb != null) {
@@ -222,9 +180,51 @@ function onUpdate(dc as Dc) as Void {
         System.println("BodyBattery err: " + ex);
         // keep lastBodyBattStr
     }
+    dc.drawText(scaleX(bb_posX), scaleY(bb_posY), tempAndDateFont, lastBodyBattStr, Graphics.TEXT_JUSTIFY_LEFT);
 
     dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-    dc.drawText(scaleX(bb_posX), scaleY(bb_posY), smallFont40, lastBodyBattStr, Graphics.TEXT_JUSTIFY_LEFT);
+
+    //////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    /////////////////////////////// MIDDLE BANNER ////////////////////
+
+    ////////// Draw #CALS BURNED
+    if (actInfo.calories != null) {
+        currentCals = actInfo.calories;
+        var calsString = formatNumberK(currentCals);
+        dc.drawText(scaleX(cals_posX), scaleY(cals_posY), StatsFont, calsString, Graphics.TEXT_JUSTIFY_CENTER);
+    } else {
+        System.println("Cals is Null!");
+    }
+
+    ////////// Draw #HEART RATE
+    if (currentInfo.currentHeartRate != null) {
+        currentHR = currentInfo.currentHeartRate;
+        var hrString = currentHR.toString(); // Convert Number to String
+        dc.drawText(scaleX(hr_posX), scaleY(hr_posY), StatsFont, hrString, Graphics.TEXT_JUSTIFY_CENTER);
+    } else {
+        System.println("Heart rate is Null!");
+    }
+
+    ////////// Draw #STEPS
+    if (actInfo.steps != null) {
+        currentSteps = actInfo.steps;
+        var stepsString = formatNumberK(currentSteps);
+        dc.drawText(scaleX(steps_posX), scaleY(steps_posY), StatsFont, stepsString, Graphics.TEXT_JUSTIFY_CENTER);
+    } else {
+        System.println("Steps is Null!");
+    }
+
+    //////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    /////////////////////////////// BOTTOM BANNER ////////////////////
+
+    // Set font to black to draw battery level
+    dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_TRANSPARENT);
+
+    ////////// Draw BATTERY
+    if (systemInfo != null) {
+        var battString = systemInfo.battery.toNumber().toString() + "%";
+        dc.drawText(scaleX(pow_posX), scaleY(pow_posY), BatteryFont, battString, Graphics.TEXT_JUSTIFY_LEFT);
+    }
 
 }
 
@@ -240,72 +240,49 @@ function drawBackground(dc as Dc) as Void {
 
 }
 
+function drawTime(dc as Dc) as Void {
+    var yellow = 0xFFEABD42;
+    dc.setColor(yellow, Graphics.COLOR_TRANSPARENT);
 
-function drawTime(dc as Dc, timeString as String) as Void {
-    var spacing = 2;
-    var totalWidth = 0;
+    // Build the time string you’ll actually draw
+    var now  = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
+    var hour = now.hour;
+    var minute = now.min;
 
-    var nowInfo = Gregorian.info(Time.now(), Time.FORMAT_MEDIUM);
-    var hour = nowInfo.hour;
-    var minute = nowInfo.min;
-    // var hour = 56;
-    // var minute = 99;
-
-    // Hour digits
-    var digitOne = hour / 10;  // tens digit
-    var digitTwo = hour % 10;  // ones digit
-
-    // Minute digits
-    var digitThree = minute / 10; 
-    var digitFour = minute % 10; 
-
-
-    // Calculate total width
-    for (var i = 0; i < timeString.length(); i++) {
-        var img;
-
-        img = digitImages[0];
-
-        totalWidth += img.getWidth() + spacing;
+    var is24 = false; // or your is24hPref()
+    var ampm = "";
+    if (!is24) {
+        ampm = (hour < 12) ? "AM" : "PM";
+        var h12 = hour % 12;
+        hour = (h12 == 0) ? 12 : h12;
     }
+    var timeText = hour.toString() + ":" + (minute < 10 ? "0" : "") + minute.toString();
 
-    totalWidth -= spacing;
+    // Vertically center using text height (y is the baseline)
+    var x = scaleX(200.0);
+    var y = scaleY(138.0);
 
-    // Centering
-    var x = centerX - (digitImages[0].getWidth() * 2.5);
-    var y = scaleY(163.0);
+    // Draw the main time centered
+    dc.drawText(x, y, TimeFont, timeText, Graphics.TEXT_JUSTIFY_CENTER);
 
-    // Draw each digit
-    for (var i = 0; i < timeString.length(); i++) {
+    // ---- AM/PM to the right of the time ----
+    if (!is24) {
+        // Measure how wide the time text is
+        var timeW = dc.getTextWidthInPixels(timeText, TimeFont);
 
-        var img;
+        // Padding between time and AM/PM
+        var pad = scaleX(8.0); // tweak as you like
 
-        if (i == 0){
-            img = digitImages[digitOne];
-            // img = yellowTwo;
-        } else if (i == 1){
-            img = digitImages[digitTwo];
-            // img = yellowTwo;
-        } else if (i == 2){
-            img = digitImages[10];
-        } else if (i == 3){
-            img = digitImages[digitThree];
-        } else {
-            img = digitImages[digitFour];
-        }
-        // var ch = timeString[i];
-        
+        // X position: right edge of centered time = centerX + timeW/2
+        var ampmX = (x + (timeW / 2) + pad).toNumber();
 
-        // if (ch == ":") {
-        //     img = digitImages[10];
-        // } else {
-        //     var digit = ch.toNumber();
-        //     if (digit == null) { continue; }
-        //     img = digitImages[digit];
-        // }
+        // Align vertically with the time baseline, or nudge up a bit:
+        var ampmH = dc.getTextWidthInPixels("AM", AMPMFont); // smaller font
+        var ampmY = (y + dc.getFontHeight(TimeFont)/2); 
+        // 0.5 centers by bbox; 0.55 often looks nicer visually
 
-        dc.drawBitmap(x, y, img);
-        x += img.getWidth() + spacing;
+        dc.setColor(yellow, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(ampmX, ampmY, AMPMFont, ampm, Graphics.TEXT_JUSTIFY_LEFT);
     }
 }
 
